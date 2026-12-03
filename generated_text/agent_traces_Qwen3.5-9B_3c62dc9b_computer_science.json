@@ -1,0 +1,4271 @@
+{
+ "Is a variable name starting with a digit allowed in Python according to the document's content on naming conventions?": [
+  {
+   "query": "Is a variable name starting with a digit allowed in Python according to the document's content on naming conventions?",
+   "shown": [
+    157,
+    168,
+    674,
+    321,
+    354
+   ],
+   "relevant": [
+    157,
+    168,
+    321
+   ],
+   "notes": "According to the document, a variable name in Python can consist of letters, digits, and underscores, but it cannot start with a digit. Examples provided include '101class' as invalid and '2nd_input' as invalid because it starts with a digit. The style guide recommends using snake_case for variable names.",
+   "next_query": null
+  }
+ ],
+ "What are the key differences between the Waterfall and V-model software development life cycle approaches in terms of how testing is integrated?": [
+  {
+   "query": "What are the key differences between the Waterfall and V-model software development life cycle approaches in terms of how testing is integrated?",
+   "shown": [
+    832,
+    873,
+    870,
+    831,
+    869
+   ],
+   "relevant": [
+    832,
+    870,
+    831
+   ],
+   "notes": "The Waterfall model is a sequential process where testing occurs only after the implementation phase is complete, often leading to late discovery of defects. In contrast, the V-model integrates testing throughout the lifecycle by associating specific verification and validation phases with each design and implementation step, ensuring tests are planned in coordination with development activities.",
+   "next_query": null
+  }
+ ],
+ "two factor authentication vs single factor security mechanisms": [
+  {
+   "query": "two factor authentication vs single factor security mechanisms",
+   "shown": [
+    632,
+    645,
+    586,
+    649,
+    648
+   ],
+   "relevant": [
+    632,
+    645,
+    586
+   ],
+   "notes": "Single-factor authentication relies on one secret, typically a password, which is vulnerable if compromised. Two-factor authentication (2FA) requires two distinct factors, such as a password and a physical device (like a cell phone) or a one-time code, making it significantly more secure as an attacker needs both factors to hijack an account. The process involves authentication (verifying identity), authorization (defining privileges), and access enforcement (controlling access).",
+   "next_query": null
+  }
+ ],
+ "What are the key distinctions between high-level design and detail-level design in software engineering, and how do they contribute to system architecture?": [
+  {
+   "query": "What are the key distinctions between high-level design and detail-level design in software engineering, and how do they contribute to system architecture?",
+   "shown": [
+    819,
+    820,
+    821,
+    929,
+    936
+   ],
+   "relevant": [
+    819,
+    820,
+    821
+   ],
+   "notes": "High-Level Design (HLD) provides a general description of the overall system architecture, data, services, and platform relationships to convert requirements into a high-level solution. Detail-Level Design (DLD) expands on HLD by providing detailed specifications for every system element and determining the logic for each component within modules. HLD focuses on the 'what' and overall structure, while DLD focuses on the 'how' and implementation details, serving as the blueprint for the construction phase.",
+   "next_query": null
+  }
+ ],
+ "How might the principles of software engineering ethics influence the design and deployment of blockchain-based applications in modern technology systems?": [
+  {
+   "query": "How might the principles of software engineering ethics influence the design and deployment of blockchain-based applications in modern technology systems?",
+   "shown": [
+    864,
+    803,
+    505,
+    428,
+    877
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Compare the data storage methodologies of traditional data warehouses and modern data lakes, focusing on schema application timing and data structure requirements.": [
+  {
+   "query": "Compare the data storage methodologies of traditional data warehouses and modern data lakes, focusing on schema application timing and data structure requirements.",
+   "shown": [
+    767,
+    768,
+    764,
+    790,
+    766
+   ],
+   "relevant": [
+    767,
+    768,
+    764,
+    766
+   ],
+   "notes": "Traditional data warehouses use a 'schema-on-write' approach where the schema is defined before data ingestion, requiring structured data and an ETL process. In contrast, modern data lakes use 'schema-on-read' (or schema-on-analysis), allowing them to store raw, unstructured, and semi-structured data without a predefined schema. Data warehouses are optimized for relational data and business intelligence, while data lakes handle diverse data types for machine learning and analytics.",
+   "next_query": null
+  }
+ ],
+ "Extract the main difference between compilers and interpreters regarding execution speed and memory usage.": [
+  {
+   "query": "Extract the main difference between compilers and interpreters regarding execution speed and memory usage.",
+   "shown": [
+    700,
+    715,
+    667,
+    544,
+    703
+   ],
+   "relevant": [
+    700,
+    667,
+    544
+   ],
+   "notes": "Compilers scan and translate the entire source code at once, generating intermediary object code which requires more memory for linking but results in faster execution speed. Interpreters translate and execute code line-by-line without generating intermediary code, making them highly efficient in memory usage but resulting in longer overall execution time. Hybrid implementations like Java use Just-in-Time (JIT) compilation to balance these factors by compiling intermediate bytecode at runtime.",
+   "next_query": null
+  }
+ ],
+ "Which layer of an operating system's architecture handles direct interaction with hardware components like CPUs and memory while operating in privileged mode?": [
+  {
+   "query": "Which layer of an operating system's architecture handles direct interaction with hardware components like CPUs and memory while operating in privileged mode?",
+   "shown": [
+    641,
+    601,
+    604,
+    603,
+    643
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "How do binary search trees and binary heaps differ in their structure, ordering properties, and use cases, and what implications do these differences have on their performance and applications in real-world systems?": [
+  {
+   "query": "How do binary search trees and binary heaps differ in their structure, ordering properties, and use cases, and what implications do these differences have on their performance and applications in real-world systems?",
+   "shown": [
+    424,
+    425,
+    452,
+    422,
+    462
+   ],
+   "relevant": [
+    424,
+    425,
+    422,
+    462
+   ],
+   "notes": "Binary Search Trees (BSTs) organize elements hierarchically with a search tree property where left subtrees contain smaller values and right subtrees contain larger values, making them ideal for implementing sets and maps with efficient searching. In contrast, Binary Heaps are hybrid structures (array-based trees) that follow the heap property, ensuring the root is the highest-priority element, which makes them the standard implementation for priority queues. While BSTs support efficient search, insertion, and deletion in O(log n) time (if balanced), heaps optimize for O(1) access to the maximum/minimum element and O(log n) insertion/deletion, but do not support efficient arbitrary element search. These structural differences dictate their use cases: BSTs are preferred for ordered data retrieval and range queries, whereas heaps are used for scheduling, event-driven simulations, and sorting algorithms like Heapsort.",
+   "next_query": null
+  }
+ ],
+ "differences between Python lists and tuples in data handling use cases": [
+  {
+   "query": "differences between Python lists and tuples in data handling use cases",
+   "shown": [
+    409,
+    410,
+    411,
+    394,
+    412
+   ],
+   "relevant": [
+    410,
+    411
+   ],
+   "notes": "Tuples are immutable sequences that cannot be modified after creation, whereas lists are mutable. Tuples use less memory and offer better performance for large datasets due to their fixed size and immutability. They are particularly suitable for storing constants or data that should not change throughout a program.",
+   "next_query": null
+  }
+ ],
+ "Describe the sequence of steps in the TCP three-way handshake mechanism as explained in the document.": [
+  {
+   "query": "Describe the sequence of steps in the TCP three-way handshake mechanism as explained in the document.",
+   "shown": [
+    1298,
+    1302,
+    1299,
+    1300,
+    1301
+   ],
+   "relevant": [
+    1298
+   ],
+   "notes": "The TCP three-way handshake involves three steps: 1) The client sends a SYN packet to initiate the connection. 2) The server responds with a SYN-ACK packet, allocating state for the new connection. 3) The client completes the process by sending an ACK packet back to the server.",
+   "next_query": null
+  }
+ ],
+ "What is the effect of using an underscore prefix in Python function names, and how does it influence what is displayed when using the help() function on a module?": [
+  {
+   "query": "What is the effect of using an underscore prefix in Python function names, and how does it influence what is displayed when using the help() function on a module?",
+   "shown": [
+    104,
+    333,
+    110,
+    106,
+    117
+   ],
+   "relevant": [
+    333,
+    106
+   ],
+   "notes": "Function names beginning with an underscore are intended for internal use within the current module and are not meant to be used in other modules. When using the help() function on a module, only functions without an underscore prefix are displayed in the documentation, as underscore-prefixed functions are excluded from the generated list.",
+   "next_query": null
+  }
+ ],
+ "hierarchical vs multiple inheritance in Python": [
+  {
+   "query": "hierarchical vs multiple inheritance in Python",
+   "shown": [
+    261,
+    252,
+    262,
+    253,
+    238
+   ],
+   "relevant": [
+    261,
+    252,
+    262,
+    253,
+    238
+   ],
+   "notes": "Hierarchical inheritance occurs when multiple classes inherit from a single superclass, creating a tree-like structure where subclasses share common attributes and methods from the parent. Multiple inheritance allows a single class to inherit from multiple parent classes, enabling the combination of functionalities from different sources. Python supports both patterns, with hierarchical inheritance often used for clear 'is-a' relationships and multiple inheritance useful for mixins or combining distinct behaviors.",
+   "next_query": null
+  }
+ ],
+ "impact of usability testing on user adoption in software development": [
+  {
+   "query": "impact of usability testing on user adoption in software development",
+   "shown": [
+    850,
+    848,
+    871,
+    867,
+    843
+   ],
+   "relevant": [
+    850,
+    843
+   ],
+   "notes": "Usability testing evaluates the ease of use and intuitiveness of a software interface, focusing on areas like interactivity, layout, and accessibility, often occurring earlier in development than acceptance testing. In contrast, acceptance testing verifies if the software meets customer requirements and is typically performed by end-users or clients after system testing. The cost of fixing issues increases significantly the later they are detected in the development lifecycle, implying that early usability testing can reduce long-term costs by catching usability flaws before production.",
+   "next_query": "statistical impact of usability testing on user adoption rates in software"
+  },
+  {
+   "query": "statistical impact of usability testing on user adoption rates in software",
+   "shown": [
+    808,
+    869,
+    876,
+    842,
+    866
+   ],
+   "relevant": [
+    808,
+    842
+   ],
+   "notes": "Usability testing evaluates interface intuitiveness and occurs early in development, whereas acceptance testing verifies customer requirements later. Early detection of usability flaws through testing significantly reduces long-term costs, as fixing issues becomes exponentially more expensive the later they are found in the lifecycle.",
+   "next_query": "specific metrics or statistical evidence linking usability testing to increased user adoption rates"
+  },
+  {
+   "query": "specific metrics or statistical evidence linking usability testing to increased user adoption rates",
+   "shown": [
+    1199,
+    1198,
+    1352,
+    1231,
+    844
+   ],
+   "relevant": [
+    1198,
+    844
+   ],
+   "notes": "Usability testing is a nonfunctional testing method that evaluates a system's effectiveness, efficiency, and satisfaction, often involving iterative prototyping and redesign. It is distinct from verification (checking for errors) and validation (checking if the software meets user requirements), though both are essential for ensuring the final product conforms to user needs. Early detection of usability flaws through such testing reduces long-term costs and ensures the solution is accessible and inclusive for diverse users.",
+   "next_query": "statistical correlation between usability testing frequency and user adoption rates"
+  }
+ ],
+ "Summarize the primary advantage of parallel computing over traditional serial computing as described in the text.": [
+  {
+   "query": "Summarize the primary advantage of parallel computing over traditional serial computing as described in the text.",
+   "shown": [
+    511,
+    513,
+    938,
+    510,
+    512
+   ],
+   "relevant": [
+    510,
+    512
+   ],
+   "notes": "The primary advantage of parallel computing over traditional serial computing is the ability to execute code on multiple CPUs, cores, or computers simultaneously, allowing big tasks to be split into smaller parts and processed in parallel. This approach significantly optimizes execution efficiency and performance, especially on modern multicore processors and GPUs, compared to the sequential step-by-step execution of serial computing.",
+   "next_query": null
+  }
+ ],
+ "List three examples of invalid variable names that violate the naming rules described in the Python programming guide.": [
+  {
+   "query": "List three examples of invalid variable names that violate the naming rules described in the Python programming guide.",
+   "shown": [
+    157,
+    168,
+    246,
+    201,
+    381
+   ],
+   "relevant": [
+    157
+   ],
+   "notes": "Invalid variable names in Python include those starting with a digit (e.g., 101class), those containing reserved keywords (e.g., class, import, False), and names that do not follow the rule of using only letters, digits, and underscores. Variable names are case-sensitive, so 'Total' is distinct from 'total'.",
+   "next_query": null
+  }
+ ],
+ "Is the math module part of Python's Standard Library or is it a third-party package available on PyPI?": [
+  {
+   "query": "Is the math module part of Python's Standard Library or is it a third-party package available on PyPI?",
+   "shown": [
+    111,
+    376,
+    114,
+    115,
+    377
+   ],
+   "relevant": [
+    111,
+    376,
+    114
+   ],
+   "notes": "The math module is part of Python's Standard Library, described as a built-in module that provides mathematical functions and constants like sqrt() and pi. It is included in the collection of over 200 built-in modules that come with Python, distinguishing it from third-party packages available on PyPI.",
+   "next_query": null
+  }
+ ],
+ "How do solid-state drives and hard disk drives differ in terms of mechanical components and data access speed?": [
+  {
+   "query": "How do solid-state drives and hard disk drives differ in terms of mechanical components and data access speed?",
+   "shown": [
+    568,
+    569,
+    565,
+    631,
+    577
+   ],
+   "relevant": [
+    568,
+    569,
+    631
+   ],
+   "notes": "Hard disk drives (HDDs) use mechanical components like rotating platters and moving read/write heads, making them significantly slower due to physical movement. In contrast, solid-state drives (SSDs) have no moving parts, using flash memory chips instead, which allows them to be two to three orders of magnitude faster with much lower latency.",
+   "next_query": null
+  }
+ ],
+ "Identify secure coding practices that can prevent buffer overflow vulnerabilities in C programs": [
+  {
+   "query": "Identify secure coding practices that can prevent buffer overflow vulnerabilities in C programs",
+   "shown": [
+    1272,
+    1284,
+    1278,
+    1279,
+    1275
+   ],
+   "relevant": [
+    1284,
+    1278,
+    1275
+   ],
+   "notes": "Secure coding practices to prevent buffer overflows include defensive programming (validating all inputs), using safe string functions like `strncpy` or `fgets` with explicit length limits instead of unsafe functions like `strcpy`, and employing runtime protections such as stack canaries and non-executable memory pages (DEP).",
+   "next_query": null
+  }
+ ],
+ "How do the sandwich-making analogy, TCP handshake diagram, and robot class example collectively demonstrate the core principles of procedural and object-oriented programming?": [
+  {
+   "query": "How do the sandwich-making analogy, TCP handshake diagram, and robot class example collectively demonstrate the core principles of procedural and object-oriented programming?",
+   "shown": [
+    490,
+    491,
+    692,
+    196,
+    1357
+   ],
+   "relevant": [
+    490,
+    491,
+    692,
+    196,
+    1357
+   ],
+   "notes": "The sandwich-making analogy (P5) demonstrates procedural programming by breaking a task into a linear sequence of steps. The robot class example (P1, P2, P4) and TCP handshake diagram (P1) illustrate object-oriented programming by modeling real-world entities or concepts as objects containing both data (attributes like name/age) and procedures (methods like input/print). Collectively, they show that procedural programming focuses on step-by-step instructions, while OOP focuses on organizing code around self-contained objects that encapsulate data and behavior.",
+   "next_query": null
+  }
+ ],
+ "implicit vs explicit type conversion python functions": [
+  {
+   "query": "implicit vs explicit type conversion python functions",
+   "shown": [
+    363,
+    362,
+    365,
+    327,
+    371
+   ],
+   "relevant": [
+    363,
+    362,
+    365
+   ],
+   "notes": "Implicit type conversion in Python occurs automatically when operations require a type change (e.g., integer to float), while explicit conversion requires functions like int(), float(), and str(). Explicit conversion is necessary when combining different data types, such as converting string inputs to numbers for arithmetic operations.",
+   "next_query": null
+  }
+ ],
+ "What effect does a weak early architecture have on the development of large new software systems?": [
+  {
+   "query": "What effect does a weak early architecture have on the development of large new software systems?",
+   "shown": [
+    820,
+    929,
+    1356,
+    806,
+    939
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "How do relational databases and NoSQL databases differ in their approaches to data normalization and scalability?": [
+  {
+   "query": "How do relational databases and NoSQL databases differ in their approaches to data normalization and scalability?",
+   "shown": [
+    795,
+    756,
+    759,
+    789,
+    792
+   ],
+   "relevant": [
+    756,
+    759,
+    789
+   ],
+   "notes": "Relational databases (RDBMS) use a row-based table structure and rely on database normalization to reduce redundancy and improve integrity, which can lead to expensive joins. In contrast, NoSQL databases are schema-agnostic, optimized for unstructured data, and prioritize horizontal scalability and fault tolerance over strict normalization and ACID compliance, often using eventual consistency instead.",
+   "next_query": null
+  }
+ ],
+ "Compare relational and nonrelational databases in terms of their data modeling approaches.": [
+  {
+   "query": "Compare relational and nonrelational databases in terms of their data modeling approaches.",
+   "shown": [
+    756,
+    758,
+    792,
+    728,
+    789
+   ],
+   "relevant": [
+    756,
+    758,
+    789
+   ],
+   "notes": "Relational databases use a table-based model with rows and columns, optimized for structured data and SQL queries, while nonrelational databases employ diverse storage models like key-value, document, columnar, or graph structures to handle unstructured or semi-structured data without rigid schemas. Nonrelational systems are designed for scalability and flexibility, often avoiding the expensive joins and normalization constraints inherent in the relational model. Specific nonrelational types include hierarchical, flat file, XML, and NoSQL databases, each with unique data modeling approaches tailored to specific data types and access patterns.",
+   "next_query": null
+  }
+ ],
+ "How many built-in Python modules are explicitly listed in the document as examples for date manipulation and GUI development?": [
+  {
+   "query": "How many built-in Python modules are explicitly listed in the document as examples for date manipulation and GUI development?",
+   "shown": [
+    111,
+    114,
+    116,
+    118,
+    117
+   ],
+   "relevant": [
+    111,
+    114
+   ],
+   "notes": "The document lists 'datetime' as a built-in module for date manipulation. For GUI development, 'tkinter' is identified as the built-in module, while 'turtle' is listed as an educational framework for simple graphics.",
+   "next_query": null
+  }
+ ],
+ "Analyze how two-dimensional data structures like matrices can be represented and navigated in Python using nested lists, including the indexing strategy and iteration patterns required for row-wise and column-wise operations.": [
+  {
+   "query": "Analyze how two-dimensional data structures like matrices can be represented and navigated in Python using nested lists, including the indexing strategy and iteration patterns required for row-wise and column-wise operations.",
+   "shown": [
+    159,
+    161,
+    338,
+    158,
+    347
+   ],
+   "relevant": [
+    159,
+    161,
+    338,
+    158
+   ],
+   "notes": "Two-dimensional data structures in Python are represented as list-of-lists, where each inner list represents a row. Indexing follows a two-step process: the outer index selects the row, and the inner index selects the column (e.g., matA[1][2]). Row-wise iteration uses a nested loop with the outer loop iterating over rows and the inner loop over columns, while column-wise operations typically require transposing the data or using specific indexing logic to access elements across rows.",
+   "next_query": "How to implement column-wise iteration over a list-of-lists in Python without transposing the matrix?"
+  },
+  {
+   "query": "How to implement column-wise iteration over a list-of-lists in Python without transposing the matrix?",
+   "shown": [
+    40,
+    48,
+    160,
+    162,
+    151
+   ],
+   "relevant": [
+    160
+   ],
+   "notes": "Two-dimensional data structures in Python are represented as list-of-lists, where each inner list represents a row. Indexing follows a two-step process: the outer index selects the row, and the inner index selects the column (e.g., matA[1][2]). Row-wise iteration uses a nested loop with the outer loop iterating over rows and the inner loop over columns, while column-wise operations typically require transposing the data or using specific indexing logic to access elements across rows.",
+   "next_query": "How to implement column-wise iteration over a list-of-lists in Python without explicitly transposing the matrix?"
+  },
+  {
+   "query": "How to implement column-wise iteration over a list-of-lists in Python without explicitly transposing the matrix?",
+   "shown": [
+    149,
+    293,
+    165,
+    47,
+    292
+   ],
+   "relevant": [
+    47
+   ],
+   "notes": "Two-dimensional data structures in Python are represented as list-of-lists, where each inner list represents a row. Indexing follows a two-step process: the outer index selects the row, and the inner index selects the column (e.g., matA[1][2]). Row-wise iteration uses a nested loop with the outer loop iterating over rows and the inner loop over columns, while column-wise operations typically require transposing the data or using specific indexing logic to access elements across rows.",
+   "next_query": "How to implement column-wise iteration over a list-of-lists in Python without transposing the matrix?"
+  }
+ ],
+ "string formatting techniques in Python using format method and alignment specifiers": [
+  {
+   "query": "string formatting techniques in Python using format method and alignment specifiers",
+   "shown": [
+    139,
+    133,
+    138,
+    337,
+    400
+   ],
+   "relevant": [
+    139,
+    133,
+    138,
+    400
+   ],
+   "notes": "Python string formatting using the format() method involves replacement fields with optional alignment specifiers (<, >, ^) and field widths. The field width specifies the minimum length, padding with spaces if the string is shorter, while the alignment character determines left, right, or center alignment. Format specifiers can also control number formatting (e.g., decimal places, leading zeros) and precision.",
+   "next_query": null
+  }
+ ],
+ "Which specific error occurs when attempting to access a non-existent file in Python?": [
+  {
+   "query": "Which specific error occurs when attempting to access a non-existent file in Python?",
+   "shown": [
+    257,
+    277,
+    268,
+    286,
+    345
+   ],
+   "relevant": [
+    277
+   ],
+   "notes": "When attempting to access a non-existent file in Python, the specific error that occurs is FileNotFoundError. This error is listed under runtime errors that may happen when reading a file due to an invalid filename or path.",
+   "next_query": null
+  }
+ ],
+ "Explain the differences between lexical analysis and semantic analysis in compiler design, including specific optimization techniques used in each phase that are mentioned in the text.": [
+  {
+   "query": "Explain the differences between lexical analysis and semantic analysis in compiler design, including specific optimization techniques used in each phase that are mentioned in the text.",
+   "shown": [
+    701,
+    715,
+    710,
+    713,
+    497
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Explain the fundamental differences between schema-on-write and schema-on-read approaches in data management systems, including their respective strengths and limitations.": [
+  {
+   "query": "Explain the fundamental differences between schema-on-write and schema-on-read approaches in data management systems, including their respective strengths and limitations.",
+   "shown": [
+    793,
+    768,
+    764,
+    760,
+    767
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Compare the primary functions of the Query Processor and Storage Manager components in Database Management Systems as described in the document. The Query Processor handles schema definition and access permissions through database languages, while the Storage Manager focuses on physical data organization and recovery mechanisms. The summary distinguishes these roles by associating query optimization with the Query Processor and data persistence/concurrency with the Storage Manager.": [
+  {
+   "query": "Compare the primary functions of the Query Processor and Storage Manager components in Database Management Systems as described in the document. The Query Processor handles schema definition and access permissions through database languages, while the Storage Manager focuses on physical data organization and recovery mechanisms. The summary distinguishes these roles by associating query optimization with the Query Processor and data persistence/concurrency with the Storage Manager.",
+   "shown": [
+    787,
+    732,
+    731,
+    789,
+    733
+   ],
+   "relevant": [
+    732,
+    731
+   ],
+   "notes": "The Query Processor acts as an intermediary between users and the DBMS engine, handling tasks like query parsing, rewriting, optimization, and execution using languages such as SQL. The Storage Manager is responsible for the physical aspects of data management, including editing, storing, updating, deleting, and retrieving data, as well as managing transactions, buffers, locks, and recovery. These components are distinct within the DBMS architecture, with the Query Processor focusing on logical query handling and the Storage Manager on physical data organization and persistence.",
+   "next_query": null
+  }
+ ],
+ "Explain how a subclass in object-oriented programming can both extend and customize the functionality of its superclass while maintaining access to inherited attributes and methods.": [
+  {
+   "query": "Explain how a subclass in object-oriented programming can both extend and customize the functionality of its superclass while maintaining access to inherited attributes and methods.",
+   "shown": [
+    241,
+    261,
+    238,
+    239,
+    260
+   ],
+   "relevant": [
+    241,
+    261,
+    238,
+    239,
+    260
+   ],
+   "notes": "A subclass extends a superclass by inheriting all its attributes and methods, establishing an 'is-a' relationship. It customizes functionality by overriding existing methods to change behavior or adding new unique methods and attributes. The 'super()' function allows the subclass to access and call the superclass's methods, ensuring inherited functionality remains accessible.",
+   "next_query": null
+  }
+ ],
+ "compare top-tested and bottom-tested loops in programming": [
+  {
+   "query": "compare top-tested and bottom-tested loops in programming",
+   "shown": [
+    681,
+    684,
+    682,
+    382,
+    56
+   ],
+   "relevant": [
+    681,
+    684,
+    682
+   ],
+   "notes": "Top-tested loops (like while loops) check the condition before executing the body, meaning they may not run at all if the condition is initially false. Bottom-tested loops (like do...while loops) check the condition after executing the body, guaranteeing that the loop runs at least once. Both types can be condition-controlled (non-determinative) or count-controlled (determinative).",
+   "next_query": null
+  }
+ ],
+ "How do the error-handling mechanisms of the find() and index() string methods compare when a substring is not found in Python?": [
+  {
+   "query": "How do the error-handling mechanisms of the find() and index() string methods compare when a substring is not found in Python?",
+   "shown": [
+    132,
+    131,
+    128,
+    145,
+    337
+   ],
+   "relevant": [
+    132,
+    131,
+    145
+   ],
+   "notes": "The find() method returns -1 if the substring is not found, whereas the index() method raises a ValueError under the same condition. Both methods return the index of the first occurrence of the substring if it exists.",
+   "next_query": null
+  }
+ ],
+ "List the four fundamental components of computational thinking mentioned in the section that helps solve problems like managing a monthly budget.": [
+  {
+   "query": "List the four fundamental components of computational thinking mentioned in the section that helps solve problems like managing a monthly budget.",
+   "shown": [
+    883,
+    905,
+    872,
+    849,
+    861
+   ],
+   "relevant": [
+    905,
+    872
+   ],
+   "notes": "The four fundamental components of computational thinking mentioned in the context of solving everyday problems like managing a monthly budget are decomposition, pattern recognition, abstraction, and algorithms (or automation). These components are explicitly listed in the section discussing the application of computational thinking to budget management.",
+   "next_query": null
+  }
+ ],
+ "python package image manipulation": [
+  {
+   "query": "python package image manipulation",
+   "shown": [
+    114,
+    388,
+    350,
+    1018,
+    116
+   ],
+   "relevant": [
+    114
+   ],
+   "notes": "The Python Package Index (PyPI) is the official third-party software library for Python where modules can be found and installed. The 'pillow' module is specifically listed as a third-party module on PyPI used for image processing in formats like JPG and PNG.",
+   "next_query": "python pillow module image manipulation details"
+  },
+  {
+   "query": "python pillow module image manipulation details",
+   "shown": [
+    336,
+    115,
+    106,
+    110,
+    93
+   ],
+   "relevant": [
+    115
+   ],
+   "notes": "The Pillow module is a third-party library used for image processing in formats like JPG and PNG. It is available on the Python Package Index (PyPI) and is often used alongside MoviePy for video editing.",
+   "next_query": null
+  }
+ ],
+ "Which text alignment specifiers are commonly used in dynamic string formatting systems to control visual presentation of data in fixed-width layouts?": [
+  {
+   "query": "Which text alignment specifiers are commonly used in dynamic string formatting systems to control visual presentation of data in fixed-width layouts?",
+   "shown": [
+    139,
+    401,
+    138,
+    133,
+    400
+   ],
+   "relevant": [
+    139,
+    138
+   ],
+   "notes": "Common text alignment specifiers in dynamic string formatting systems are '<' for left-alignment, '>' for right-alignment, and '^' for center-alignment. These symbols are placed after the field width (minimum length) in the format specification, such as '{name: <10}' or '{name: ^20}'.",
+   "next_query": null
+  }
+ ],
+ "platform as a service function as a service auto-scaling billing comparison": [
+  {
+   "query": "platform as a service function as a service auto-scaling billing comparison",
+   "shown": [
+    1098,
+    1148,
+    1084,
+    1086,
+    1101
+   ],
+   "relevant": [
+    1098,
+    1086,
+    1101
+   ],
+   "notes": "PaaS offers flexible scaling where customers must configure capacity and pay for resources even during idle times, whereas FaaS provides true auto-scaling with no cost when functions are idle, billing only per event invocation. PaaS pricing is generally based on compute, storage, and network usage, while FaaS costs are strictly usage-based with no fixed monthly charges. Both models offer scalability, but FaaS eliminates the need for resource forecasting and configuration required in PaaS.",
+   "next_query": null
+  }
+ ],
+ "How might the use of decentralized applications in Web 3.0 impact user data privacy compared to traditional centralized platforms?": [
+  {
+   "query": "How might the use of decentralized applications in Web 3.0 impact user data privacy compared to traditional centralized platforms?",
+   "shown": [
+    955,
+    962,
+    1051,
+    1045,
+    945
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Can a function in Python modify a global variable's value without using the 'global' keyword inside its scope?": [
+  {
+   "query": "Can a function in Python modify a global variable's value without using the 'global' keyword inside its scope?",
+   "shown": [
+    332,
+    74,
+    71,
+    75,
+    89
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "advantages of using list comprehensions over traditional loops in Python": [
+  {
+   "query": "advantages of using list comprehensions over traditional loops in Python",
+   "shown": [
+    162,
+    187,
+    393,
+    36,
+    338
+   ],
+   "relevant": [
+    162,
+    338
+   ],
+   "notes": "List comprehensions provide a compact, single-line syntax to create new lists by applying an expression to each item in an iterable, replacing verbose traditional for loops with append statements. They are particularly advantageous for readability and conciseness when transforming data, such as squaring numbers or filtering elements, as demonstrated by the equivalence between a multi-line loop and a one-line comprehension.",
+   "next_query": "What are the specific performance or readability advantages of list comprehensions compared to traditional for loops in Python?"
+  },
+  {
+   "query": "What are the specific performance or readability advantages of list comprehensions compared to traditional for loops in Python?",
+   "shown": [
+    717,
+    163,
+    149,
+    164,
+    159
+   ],
+   "relevant": [
+    163,
+    164
+   ],
+   "notes": "List comprehensions offer advantages in readability and conciseness by allowing data transformation and filtering in a single, compact line of code, replacing verbose traditional for loops with append statements. They support filtering by adding a condition clause, enabling the creation of new lists based on specific criteria without explicit if-statements inside the loop.",
+   "next_query": "performance benefits of list comprehensions over traditional loops in Python"
+  },
+  {
+   "query": "performance benefits of list comprehensions over traditional loops in Python",
+   "shown": [
+    48,
+    165,
+    161,
+    40,
+    349
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Can dictionary keys in Python be modified after they are set?": [
+  {
+   "query": "Can dictionary keys in Python be modified after they are set?",
+   "shown": [
+    176,
+    173,
+    189,
+    177,
+    339
+   ],
+   "relevant": [
+    189
+   ],
+   "notes": "Dictionary keys in Python must be immutable objects, while the dictionary itself is mutable. Although the dictionary's content (values) can be modified, the keys cannot be changed after they are set.",
+   "next_query": null
+  }
+ ],
+ "handling file paths in python across different operating systems": [
+  {
+   "query": "handling file paths in python across different operating systems",
+   "shown": [
+    274,
+    345,
+    273,
+    277,
+    264
+   ],
+   "relevant": [
+    274,
+    273
+   ],
+   "notes": "To handle file paths across different operating systems in Python, use forward slashes (/) for all paths, as they work on Windows, Mac, and Linux. On Windows, if backslashes are used, they must be escaped (e.g., '\\\\') or the string must be prefixed with 'r' to prevent escape sequence interpretation. The open() function requires the full path to the file if it is not in the same directory as the Python script.",
+   "next_query": "How to use raw strings (r'') for file paths in Python on Windows to avoid escape sequence issues?"
+  },
+  {
+   "query": "How to use raw strings (r'') for file paths in Python on Windows to avoid escape sequence issues?",
+   "shown": [
+    397,
+    326,
+    965,
+    398,
+    385
+   ],
+   "relevant": [],
+   "notes": "The provided search results and notes confirm that using forward slashes (/) is the best practice for handling file paths across Windows, macOS, and Linux in Python. It is also noted that on Windows, backslashes require escaping (e.g., '\\') or the use of raw strings (e.g., 'r\\path'). The `open()` function requires the full path if the file is not in the script's directory. No new information regarding specific path manipulation functions (like `os.path` or `pathlib`) was found in the new pages.",
+   "next_query": "Python os.path vs pathlib for cross-platform file paths"
+  },
+  {
+   "query": "Python os.path vs pathlib for cross-platform file paths",
+   "shown": [
+    626,
+    3,
+    350,
+    976,
+    654
+   ],
+   "relevant": [],
+   "notes": "The provided search results and notes confirm that using forward slashes (/) is the best practice for handling file paths across Windows, macOS, and Linux in Python. It is also noted that on Windows, backslashes require escaping (e.g., '\\') or the use of raw strings (e.g., 'r\\path'). The `open()` function requires the full path if the file is not in the script's directory. No new information regarding specific path manipulation functions (like `os.path` or `pathlib`) was found in the new pages.",
+   "next_query": "Python os.path and pathlib module for cross-platform file path handling"
+  }
+ ],
+ "Does the document recommend using context managers over explicit file closure for resource management in Python file operations?": [
+  {
+   "query": "Does the document recommend using context managers over explicit file closure for resource management in Python file operations?",
+   "shown": [
+    345,
+    385,
+    270,
+    628,
+    274
+   ],
+   "relevant": [
+    270
+   ],
+   "notes": "The document explains that the close() function is necessary to finalize changes and ensure contents are saved correctly when writing to files. It also notes that write mode overwrites existing files while append mode adds to them, but does not explicitly compare context managers to explicit file closure for resource management.",
+   "next_query": "Does the document recommend using context managers over explicit file closure for resource management in Python file operations?"
+  }
+ ],
+ "What characteristic of lists in Python allows them to be modified after creation?": [
+  {
+   "query": "What characteristic of lists in Python allows them to be modified after creation?",
+   "shown": [
+    407,
+    149,
+    410,
+    80,
+    176
+   ],
+   "relevant": [
+    407,
+    149,
+    410,
+    80
+   ],
+   "notes": "Python lists are mutable, meaning their contents can be changed after creation. This mutability allows operations like append(), remove(), and pop() to modify the list. In contrast, tuples are immutable and cannot be modified once created.",
+   "next_query": null
+  }
+ ],
+ "Calculate average memory access time given 0.85 hit rate 2ns cache 20ns memory access": [
+  {
+   "query": "Calculate average memory access time given 0.85 hit rate 2ns cache 20ns memory access",
+   "shown": [
+    584,
+    570,
+    585,
+    623,
+    581
+   ],
+   "relevant": [
+    570
+   ],
+   "notes": "The average memory access time is calculated using the formula: (Hit Rate × Cache Access Time) + (Miss Rate × Memory Access Time). Given a hit rate of 0.85, cache time of 2ns, and memory time of 20ns, the miss rate is 0.15. The calculation is (0.85 × 2) + (0.15 × 20) = 1.7 + 3.0 = 4.7ns.",
+   "next_query": null
+  }
+ ],
+ "Compare the scalability characteristics of algorithms with linear time complexity O(N) versus those with quadratic time complexity O(N²) when processing datasets containing one million elements, referencing their performance degradation patterns as input size increases.": [
+  {
+   "query": "Compare the scalability characteristics of algorithms with linear time complexity O(N) versus those with quadratic time complexity O(N²) when processing datasets containing one million elements, referencing their performance degradation patterns as input size increases.",
+   "shown": [
+    440,
+    441,
+    437,
+    438,
+    466
+   ],
+   "relevant": [
+    440,
+    441,
+    466
+   ],
+   "notes": "Linear time complexity O(N) algorithms require resources that increase proportionally with input size (doubling input doubles resources), whereas quadratic time complexity O(N²) algorithms require resources that increase with the square of the input size (doubling input quadruples resources). For a dataset of one million elements, the performance degradation of O(N²) algorithms is significantly more severe than O(N) algorithms, as the resource usage grows exponentially faster relative to input size increases. In practice, O(N²) is often considered the limit for real-world algorithms on large datasets, while O(N) is preferred for frequent operations on large data.",
+   "next_query": null
+  }
+ ],
+ "heap sort binary heap element removal steps count for sorted array": [
+  {
+   "query": "heap sort binary heap element removal steps count for sorted array",
+   "shown": [
+    452,
+    473,
+    451,
+    424,
+    474
+   ],
+   "relevant": [
+    451,
+    424
+   ],
+   "notes": "Heapsort works by first building a binary heap from the input array in O(N) time, then repeatedly removing the root element (the highest priority) and re-heapifying the remaining elements. Each removal operation takes O(log N) time because it involves swapping the root with the last element and performing a 'sift-down' (or heapify) operation that traverses the height of the tree. For a sorted array, the initial build-heap step still takes O(N) time, and the subsequent removal of N elements each taking O(log N) results in a total time complexity of O(N log N).",
+   "next_query": null
+  }
+ ],
+ "What factors contribute to inaccuracies in mathematical computations when using programming languages, based on examples of floating-point operations?": [
+  {
+   "query": "What factors contribute to inaccuracies in mathematical computations when using programming languages, based on examples of floating-point operations?",
+   "shown": [
+    368,
+    325,
+    389,
+    358,
+    372
+   ],
+   "relevant": [
+    368,
+    325,
+    389,
+    372
+   ],
+   "notes": "Floating-point inaccuracies arise because computers store numbers in binary, leading to round-off errors where values like 0.1 are approximated. These errors can accumulate during calculations, as seen in examples involving tips or geometric areas. Python provides the round() function to mitigate these inaccuracies in output, and overflow errors can occur if values exceed the floating-point range.",
+   "next_query": null
+  }
+ ],
+ "Which magic method enables a Python class to define custom behavior for the equality operator (==)?": [
+  {
+   "query": "Which magic method enables a Python class to define custom behavior for the equality operator (==)?",
+   "shown": [
+    207,
+    209,
+    341,
+    208,
+    215
+   ],
+   "relevant": [
+    209
+   ],
+   "notes": "The magic method that enables a Python class to define custom behavior for the equality operator (==) is __eq__(self, other). This is explicitly listed in the table within page P2 under the section 'Overloading comparison operators'.",
+   "next_query": null
+  }
+ ],
+ "Which design principle in operating systems ensures controlled access to hardware resources through user authentication and authorization mechanisms?": [
+  {
+   "query": "Which design principle in operating systems ensures controlled access to hardware resources through user authentication and authorization mechanisms?",
+   "shown": [
+    588,
+    637,
+    645,
+    648,
+    632
+   ],
+   "relevant": [
+    645,
+    632
+   ],
+   "notes": "The design principle ensuring controlled access to hardware resources through user authentication and authorization is the 'protection' mechanism. This mechanism consists of three aspects: authentication (verifying user identity), authorization (determining permitted operations), and access enforcement (controlling actual access).",
+   "next_query": null
+  }
+ ],
+ "Analyze how the three-stage compilation process (front end, middle end, back end) enables both platform independence and performance optimization in modern programming language implementations.": [
+  {
+   "query": "Analyze how the three-stage compilation process (front end, middle end, back end) enables both platform independence and performance optimization in modern programming language implementations.",
+   "shown": [
+    701,
+    713,
+    715,
+    710,
+    700
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Explain how exception handling improves software reliability in file operations": [
+  {
+   "query": "Explain how exception handling improves software reliability in file operations",
+   "shown": [
+    280,
+    264,
+    283,
+    690,
+    286
+   ],
+   "relevant": [
+    280,
+    264,
+    283,
+    286
+   ],
+   "notes": "Exception handling improves software reliability in file operations by allowing programs to catch specific errors (like FileNotFoundError) instead of terminating abruptly. This is achieved using 'try' and 'except' blocks, which enable the program to display user-friendly error messages and continue execution or prompt for new input. Additionally, raising exceptions allows functions to explicitly signal invalid conditions, ensuring errors are handled gracefully rather than causing silent failures or crashes.",
+   "next_query": null
+  }
+ ],
+ "List all Python exception types mentioned in the text that should be handled when validating data integrity, and describe the programming contexts in which each typically occurs": [
+  {
+   "query": "List all Python exception types mentioned in the text that should be handled when validating data integrity, and describe the programming contexts in which each typically occurs",
+   "shown": [
+    277,
+    282,
+    286,
+    264,
+    280
+   ],
+   "relevant": [
+    277,
+    282,
+    286,
+    280
+   ],
+   "notes": "The text identifies FileNotFoundError as occurring when a filename or path is invalid, and IndexError/ValueError as occurring when a file's format is invalid or data conversion fails (e.g., converting a string to a number). These exceptions are typically handled in contexts involving file reading, data parsing, and type validation.",
+   "next_query": null
+  }
+ ],
+ "math module functions versus built-in functions availability requirements": [
+  {
+   "query": "math module functions versus built-in functions availability requirements",
+   "shown": [
+    376,
+    377,
+    111,
+    378,
+    325
+   ],
+   "relevant": [
+    376,
+    377,
+    325
+   ],
+   "notes": "Built-in functions (e.g., print, input, round, abs) are always available and do not require importing, whereas math module functions (e.g., sqrt, log, pow) require importing the math module to access. The math module provides specific mathematical functions and constants like pi and e that are not part of the built-in set.",
+   "next_query": null
+  }
+ ],
+ "Explain how the design principles of the C programming language contribute to its widespread use in systems programming and long-term software projects.": [
+  {
+   "query": "Explain how the design principles of the C programming language contribute to its widespread use in systems programming and long-term software projects.",
+   "shown": [
+    719,
+    656,
+    335,
+    531,
+    493
+   ],
+   "relevant": [
+    493
+   ],
+   "notes": "C's design principles contribute to its widespread use in systems programming and long-term projects through manual memory management, which offers high efficiency and control comparable to assembly code. Its portability allows the same code to run across different hardware architectures and operating systems, while modularity supports dividing programs into reusable components. Additionally, C supports procedural and structured programming paradigms, providing a robust foundation for complex software development.",
+   "next_query": null
+  }
+ ],
+ "Do all process scheduling algorithms prioritize fairness over minimizing response time in multitasking environments?": [
+  {
+   "query": "Do all process scheduling algorithms prioritize fairness over minimizing response time in multitasking environments?",
+   "shown": [
+    614,
+    642,
+    615,
+    644,
+    646
+   ],
+   "relevant": [
+    614,
+    615,
+    644
+   ],
+   "notes": "Scheduling algorithms do not all prioritize fairness over minimizing response time; their goals vary. Round-robin (RR) is designed to ensure fairness by giving each process an equal share of CPU time. In contrast, Shortest Time to Completion First (STCF) and Shortest Remaining Processing Time (SRPT) prioritize minimizing waiting time or response time, even if this results in unfairness for longer processes. A good scheduling algorithm ideally balances minimizing response time, efficient resource utilization, and fairness.",
+   "next_query": null
+  }
+ ],
+ "result string repetition 'banjo' multiplied by 3 python": [
+  {
+   "query": "result string repetition 'banjo' multiplied by 3 python",
+   "shown": [
+    367,
+    354,
+    246,
+    322,
+    389
+   ],
+   "relevant": [
+    367,
+    389
+   ],
+   "notes": "In Python, the multiplication operator (*) acts as a repetition operator when used with a string and an integer. For example, 'banjo' * 3 results in 'banjobanjobanjo'. This operation creates a new string containing n copies of the original string s.",
+   "next_query": null
+  }
+ ],
+ "What are the differences between white box testing and black box testing in terms of tester knowledge and testing focus?": [
+  {
+   "query": "What are the differences between white box testing and black box testing in terms of tester knowledge and testing focus?",
+   "shown": [
+    844,
+    1289,
+    848,
+    1290,
+    1291
+   ],
+   "relevant": [
+    844,
+    1289
+   ],
+   "notes": "White box testing requires the tester to have knowledge of the internal code structure, while black box testing is conducted without any knowledge of the code, focusing solely on inputs and outputs. In terms of focus, white box testing evaluates the internal logic and structure of the software, whereas black box testing verifies that the software meets its functional requirements and behaves as expected from a user's perspective.",
+   "next_query": null
+  }
+ ],
+ "What are the ethical implications of unlimited data storage in modern data management systems?": [
+  {
+   "query": "What are the ethical implications of unlimited data storage in modern data management systems?",
+   "shown": [
+    1332,
+    766,
+    1320,
+    1167,
+    1246
+   ],
+   "relevant": [
+    766,
+    1320,
+    1167
+   ],
+   "notes": "Unlimited data storage in modern systems, particularly cloud-based data lakes, allows storing vast amounts of data at low cost without immediate use, raising global issues regarding data management and potential misuse. Ethical implications include privacy concerns, the risk of data being used for malicious purposes like surveillance or hacking, and the challenge of ensuring data quality and accuracy in supercomputing environments. Responsible computing frameworks emphasize the need for transparency, privacy protection, and ethical governance when managing such large-scale data resources.",
+   "next_query": "What are the specific ethical challenges and privacy risks associated with storing unlimited data in cloud data lakes and supercomputing systems?"
+  },
+  {
+   "query": "What are the specific ethical challenges and privacy risks associated with storing unlimited data in cloud data lakes and supercomputing systems?",
+   "shown": [
+    1312,
+    768,
+    1313,
+    1314,
+    767
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "how does variable scope affect function behavior in python": [
+  {
+   "query": "how does variable scope affect function behavior in python",
+   "shown": [
+    71,
+    74,
+    72,
+    76,
+    75
+   ],
+   "relevant": [
+    71,
+    74,
+    72,
+    75
+   ],
+   "notes": "Variable scope in Python determines where a variable can be accessed. Global variables, created outside functions, are accessible throughout the program, while local variables, created inside functions, are only accessible within that function. Using the 'global' keyword allows a function to modify a global variable, but limiting scope is generally preferred to avoid bugs and make code easier to maintain.",
+   "next_query": null
+  }
+ ],
+ "How does the implementation of virtual memory systems contribute to both efficient resource utilization and enhanced security in modern operating systems?": [
+  {
+   "query": "How does the implementation of virtual memory systems contribute to both efficient resource utilization and enhanced security in modern operating systems?",
+   "shown": [
+    643,
+    636,
+    641,
+    620,
+    644
+   ],
+   "relevant": [
+    643,
+    636,
+    620,
+    644
+   ],
+   "notes": "Virtual memory systems enhance resource utilization by creating the illusion of abundant memory through techniques like paging and swapping, which allow processes to exceed physical memory limits and improve efficiency via memory sharing and reduced fragmentation. They contribute to security by providing isolation, ensuring that processes run in separate address spaces and cannot interfere with each other's data or execute unauthorized instructions, a principle reinforced by dual-mode operations and virtualization layers like hypervisors.",
+   "next_query": "How do paging and swapping mechanisms specifically address memory fragmentation and enable processes to exceed physical memory limits?"
+  },
+  {
+   "query": "How do paging and swapping mechanisms specifically address memory fragmentation and enable processes to exceed physical memory limits?",
+   "shown": [
+    624,
+    625,
+    597,
+    635,
+    637
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Does Python treat the result of dividing two integers as a floating-point number even when the result is a whole number?": [
+  {
+   "query": "Does Python treat the result of dividing two integers as a floating-point number even when the result is a whole number?",
+   "shown": [
+    325,
+    372,
+    324,
+    366,
+    322
+   ],
+   "relevant": [
+    324,
+    366,
+    322
+   ],
+   "notes": "Python treats the result of dividing two integers as a floating-point number even when the result is a whole number (e.g., 20/2 equals 10.0). This behavior applies to the true division operator (/), which always produces a float, unlike floor division (//) which returns an integer for whole number results.",
+   "next_query": null
+  }
+ ],
+ "Explain how using the get() method instead of square bracket notation when accessing dictionary values in Python prevents errors and supports safer code execution.": [
+  {
+   "query": "Explain how using the get() method instead of square bracket notation when accessing dictionary values in Python prevents errors and supports safer code execution.",
+   "shown": [
+    174,
+    176,
+    189,
+    192,
+    191
+   ],
+   "relevant": [
+    174
+   ],
+   "notes": "The get() method prevents errors by returning a default value (None or a specified argument) if a key is missing, whereas square bracket notation raises a KeyError exception when the key does not exist. This makes get() safer for code execution as it avoids runtime exceptions for missing keys.",
+   "next_query": null
+  }
+ ],
+ "What are the primary functional differences between application software, system software, and embedded software as described in the textbook?": [
+  {
+   "query": "What are the primary functional differences between application software, system software, and embedded software as described in the textbook?",
+   "shown": [
+    811,
+    804,
+    505,
+    428,
+    800
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Explain how different software development process models balance structure and flexibility in response to changing project requirements.": [
+  {
+   "query": "Explain how different software development process models balance structure and flexibility in response to changing project requirements.",
+   "shown": [
+    813,
+    870,
+    837,
+    877,
+    832
+   ],
+   "relevant": [
+    813,
+    870,
+    837,
+    832
+   ],
+   "notes": "Traditional models like Waterfall and V-model are prescriptive and sequential, offering high structure but low flexibility, making them unsuitable for projects with changing requirements. In contrast, Agile models prioritize flexibility by allowing activities to be skipped or accelerated, welcoming late changes, and using iterative/incremental delivery to adapt to evolving needs. The Incremental Model offers a middle ground by dividing work into manageable subsets but generally lacks the ability to accommodate requirement changes within an increment.",
+   "next_query": "How do hybrid process models balance the structure of traditional models with the flexibility of Agile approaches?"
+  },
+  {
+   "query": "How do hybrid process models balance the structure of traditional models with the flexibility of Agile approaches?",
+   "shown": [
+    814,
+    830,
+    869,
+    812,
+    829
+   ],
+   "relevant": [
+    814,
+    830,
+    869,
+    812,
+    829
+   ],
+   "notes": "Traditional models like Waterfall and V-model offer high structure but low flexibility, making them unsuitable for changing requirements. Agile models prioritize flexibility through iterative delivery and collaboration but may struggle with large-scale or high-risk projects. The Spiral model combines Waterfall's structure with iterative risk reduction, while the Unified Process (UP) introduces iteration but remains prescriptive. Hybrid approaches and tailoring allow teams to balance structure and flexibility based on project needs.",
+   "next_query": null
+  }
+ ],
+ "How do different process scheduling algorithms balance efficiency and fairness in CPU resource allocation?": [
+  {
+   "query": "How do different process scheduling algorithms balance efficiency and fairness in CPU resource allocation?",
+   "shown": [
+    644,
+    615,
+    614,
+    642,
+    596
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "python function manage floating-point precision loss": [
+  {
+   "query": "python function manage floating-point precision loss",
+   "shown": [
+    370,
+    325,
+    368,
+    140,
+    389
+   ],
+   "relevant": [
+    370,
+    325,
+    368,
+    140,
+    389
+   ],
+   "notes": "Python's built-in round() function can mitigate floating-point precision loss by rounding a number to a specified number of decimal places. Floating-point errors occur because computers store values in binary, leading to round-off errors for certain decimal fractions. Additionally, string formatting using the format() method with precision specifications (e.g., {:.2f}) can control the display of floating-point numbers to avoid misleading precision in output.",
+   "next_query": null
+  }
+ ],
+ "comparing mutability and performance differences between lists and tuples in Python": [
+  {
+   "query": "comparing mutability and performance differences between lists and tuples in Python",
+   "shown": [
+    410,
+    411,
+    409,
+    412,
+    350
+   ],
+   "relevant": [
+    410,
+    411
+   ],
+   "notes": "Tuples are immutable (cannot be modified after creation), whereas lists are mutable. Due to their immutability and fixed size, tuples use less memory and are generally faster to create and access than lists, especially with large datasets.",
+   "next_query": null
+  }
+ ],
+ "What function is used in Python to call a parent class's method from a subclass?": [
+  {
+   "query": "What function is used in Python to call a parent class's method from a subclass?",
+   "shown": [
+    241,
+    261,
+    260,
+    245,
+    239
+   ],
+   "relevant": [
+    260
+   ],
+   "notes": "The function used in Python to call a parent class's method from a subclass is super(). This function allows a subclass to access and invoke methods defined in its superclass, as highlighted in the chapter summary.",
+   "next_query": null
+  }
+ ],
+ "What are the best practices for managing variable scope in Python to prevent unintended side effects?": [
+  {
+   "query": "What are the best practices for managing variable scope in Python to prevent unintended side effects?",
+   "shown": [
+    104,
+    71,
+    102,
+    75,
+    674
+   ],
+   "relevant": [
+    104,
+    102
+   ],
+   "notes": "To prevent unintended side effects when importing a Python module, code should be placed inside an `if __name__ == \"__main__\":` block. This ensures that top-level code (such as test code or execution logic) only runs when the script is executed directly, rather than when it is imported by another program.",
+   "next_query": "What are the best practices for managing variable scope in Python to prevent unintended side effects?"
+  }
+ ],
+ "How do multiple inheritance and mixins differ in their approach to resolving method conflicts in object-oriented programming?": [
+  {
+   "query": "How do multiple inheritance and mixins differ in their approach to resolving method conflicts in object-oriented programming?",
+   "shown": [
+    258,
+    260,
+    238,
+    695,
+    256
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "How do relational databases and NoSQL systems differ in their approach to maintaining data consistency during high-volume transactions?": [
+  {
+   "query": "How do relational databases and NoSQL systems differ in their approach to maintaining data consistency during high-volume transactions?",
+   "shown": [
+    759,
+    735,
+    762,
+    753,
+    789
+   ],
+   "relevant": [
+    759,
+    735,
+    762,
+    753
+   ],
+   "notes": "Relational databases (RDBMS) maintain data consistency during high-volume transactions by strictly adhering to ACID properties (Atomicity, Consistency, Isolation, Durability), ensuring transactions are all-or-nothing units. In contrast, NoSQL systems often sacrifice strong consistency for availability and partition tolerance (as per the CAP theorem), adopting an 'eventual consistency' model where data replicas become consistent only after some time. NoSQL databases achieve this by distributing data across clusters and using mechanisms like consistent hashing, which allows them to scale horizontally but results in temporary inconsistencies during updates.",
+   "next_query": null
+  }
+ ],
+ "trade-offs between volatility and persistence in memory technologies": [
+  {
+   "query": "trade-offs between volatility and persistence in memory technologies",
+   "shown": [
+    563,
+    568,
+    564,
+    565,
+    567
+   ],
+   "relevant": [
+    563,
+    568,
+    564,
+    565,
+    567
+   ],
+   "notes": "Memory technologies involve trade-offs between speed, cost, density, capacity, and persistence. Volatile memories like SRAM and DRAM offer high speed but lose data when power is off, while persistent storage like SSDs and HDDs are slower but retain data without power. The memory hierarchy combines these technologies to balance performance and cost, using fast volatile memory close to the processor and slower persistent storage for large capacity.",
+   "next_query": null
+  }
+ ],
+ "example database language commands for data control": [
+  {
+   "query": "example database language commands for data control",
+   "shown": [
+    731,
+    1109,
+    787,
+    755,
+    784
+   ],
+   "relevant": [
+    731
+   ],
+   "notes": "Data Control Language (DCL) is used to control the use of features in a database management system, such as granting or revoking privileges. An example command is 'GRANT [privilege] ON [object] TO [user]'.",
+   "next_query": null
+  }
+ ],
+ "List the different types of operating system architectures and describe their structural characteristics and design principles.": [
+  {
+   "query": "List the different types of operating system architectures and describe their structural characteristics and design principles.",
+   "shown": [
+    934,
+    1349,
+    646,
+    936,
+    900
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Explain the conceptual differences between handling mutable and immutable data types during function calls in Python, using visual representations of memory references to illustrate how modifications propagate outside the function scope.": [
+  {
+   "query": "Explain the conceptual differences between handling mutable and immutable data types during function calls in Python, using visual representations of memory references to illustrate how modifications propagate outside the function scope.",
+   "shown": [
+    80,
+    81,
+    332,
+    76,
+    78
+   ],
+   "relevant": [
+    80,
+    332,
+    78
+   ],
+   "notes": "Python uses a pass-by-object-reference system where mutable objects (like lists) can be modified in place, causing changes to persist outside the function, while immutable objects (like strings) cannot be modified; instead, the function creates a new object locally, leaving the original unchanged. Visualizing this, both the argument and parameter initially point to the same memory location for mutable objects, but for immutable objects, reassignment inside the function makes the parameter point to a new memory location, leaving the original argument's reference untouched.",
+   "next_query": "visual representation of memory references for mutable vs immutable objects in Python function calls"
+  },
+  {
+   "query": "visual representation of memory references for mutable vs immutable objects in Python function calls",
+   "shown": [
+    403,
+    406,
+    405,
+    410,
+    411
+   ],
+   "relevant": [
+    403,
+    406,
+    405,
+    410,
+    411
+   ],
+   "notes": "Python uses pass-by-object-reference, where variables hold references to objects. Mutable objects (like lists) can be modified in place, affecting the original object outside the function, while immutable objects (like tuples or strings) cannot be modified; reassignment creates a new object, leaving the original unchanged. Memory diagrams show that for mutable objects, the parameter and argument point to the same object, whereas for immutable objects, reassignment changes the parameter's reference to a new object.",
+   "next_query": null
+  }
+ ],
+ "Which component in a computer system is responsible for managing data flow between the central processing unit and main memory?": [
+  {
+   "query": "Which component in a computer system is responsible for managing data flow between the central processing unit and main memory?",
+   "shown": [
+    577,
+    647,
+    537,
+    576,
+    538
+   ],
+   "relevant": [
+    537,
+    576,
+    538
+   ],
+   "notes": "The component responsible for managing data flow between the CPU and main memory is the memory controller, which is often integrated into the CPU or chipset. This controller manages the transfer of data and instructions between the processor and the main memory (RAM) via the system bus. The memory controller ensures that the CPU can efficiently access the data stored in the faster main memory compared to slower disk storage.",
+   "next_query": null
+  }
+ ],
+ "Compare the performance and use cases of Apache Spark and traditional MapReduce for large-scale data processing, highlighting their differences in processing speed and suitability for real-time analytics.": [
+  {
+   "query": "Compare the performance and use cases of Apache Spark and traditional MapReduce for large-scale data processing, highlighting their differences in processing speed and suitability for real-time analytics.",
+   "shown": [
+    777,
+    1180,
+    1178,
+    630,
+    780
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "What are the key differences between low-level and high-level programming languages regarding hardware interaction, execution speed, and developer productivity in computational systems?": [
+  {
+   "query": "What are the key differences between low-level and high-level programming languages regarding hardware interaction, execution speed, and developer productivity in computational systems?",
+   "shown": [
+    478,
+    481,
+    485,
+    484,
+    524
+   ],
+   "relevant": [
+    481,
+    485,
+    484
+   ],
+   "notes": "Low-level languages (like assembly) offer direct hardware interaction and faster execution but require significant labor and are machine-dependent. High-level languages (like Python/Java) provide high abstraction, faster development, and better productivity but execute slower and lack direct hardware control. Middle-level languages (like C/C++) serve as a compromise, offering near-low-level performance and hardware access while maintaining some high-level productivity benefits.",
+   "next_query": null
+  }
+ ],
+ "What are all the data structures that use hierarchical node relationships and their corresponding traversal methods described in the text?": [
+  {
+   "query": "What are all the data structures that use hierarchical node relationships and their corresponding traversal methods described in the text?",
+   "shown": [
+    422,
+    465,
+    453,
+    463,
+    475
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "What are some examples of how biased algorithms have affected healthcare and housing outcomes?": [
+  {
+   "query": "What are some examples of how biased algorithms have affected healthcare and housing outcomes?",
+   "shown": [
+    750,
+    716,
+    434,
+    775,
+    476
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "strong vs weak typing differences in programming languages": [
+  {
+   "query": "strong vs weak typing differences in programming languages",
+   "shown": [
+    657,
+    673,
+    503,
+    714,
+    669
+   ],
+   "relevant": [
+    657,
+    673,
+    669
+   ],
+   "notes": "Strong typing restricts variables to hold only values of their defined data type throughout their existence, whereas weak typing allows variables to hold different data types at different times. In strongly typed languages like Java, type declarations are explicit, while weakly typed languages like JavaScript omit data types during declaration. Coercion is a relaxation of type checking that allows a variable to be forced to hold a value of a different data type, which is common in weakly typed languages.",
+   "next_query": null
+  }
+ ],
+ "differences between newline escape sequence and tab escape sequence in string formatting": [
+  {
+   "query": "differences between newline escape sequence and tab escape sequence in string formatting",
+   "shown": [
+    397,
+    398,
+    326,
+    412,
+    394
+   ],
+   "relevant": [
+    397
+   ],
+   "notes": "The newline escape sequence \\n represents a character that indicates the end of a line of text, while the tab escape sequence \\t represents a character useful for indenting paragraphs or aligning text on lines.",
+   "next_query": null
+  }
+ ],
+ "How does using specific exception handling in Python compare to using a broad except clause in terms of debugging effectiveness and error management?": [
+  {
+   "query": "How does using specific exception handling in Python compare to using a broad except clause in terms of debugging effectiveness and error management?",
+   "shown": [
+    280,
+    277,
+    283,
+    286,
+    287
+   ],
+   "relevant": [
+    280,
+    277,
+    283,
+    287
+   ],
+   "notes": "Specific exception handling (e.g., `except FileNotFoundError` or `except ValueError`) allows programs to handle distinct error types with tailored responses, preventing unrelated errors from being caught and enabling more precise debugging. In contrast, broad `except` clauses catch all exceptions indiscriminately, which can mask the true cause of an error and make debugging difficult by treating different failure modes identically.",
+   "next_query": "What are the specific risks of using a bare 'except:' clause in Python regarding debugging and error masking?"
+  },
+  {
+   "query": "What are the specific risks of using a bare 'except:' clause in Python regarding debugging and error masking?",
+   "shown": [
+    257,
+    345,
+    75,
+    264,
+    278
+   ],
+   "relevant": [
+    345,
+    278
+   ],
+   "notes": "Specific exception handling allows tailored responses to distinct error types (e.g., ValueError, FileNotFoundError), preventing unrelated errors from being caught and enabling precise debugging. Broad except clauses catch all exceptions indiscriminately, which can mask the true cause of an error and make debugging difficult by treating different failure modes identically.",
+   "next_query": null
+  }
+ ],
+ "For a dataset containing 1 million items, what is the maximum number of comparisons required to locate an element using binary search according to asymptotic analysis principles?": [
+  {
+   "query": "For a dataset containing 1 million items, what is the maximum number of comparisons required to locate an element using binary search according to asymptotic analysis principles?",
+   "shown": [
+    462,
+    452,
+    437,
+    449,
+    232
+   ],
+   "relevant": [
+    449,
+    232
+   ],
+   "notes": "Binary search has a time complexity of O(log N) in the worst case, where N is the number of elements in the sorted list. This means the maximum number of comparisons grows logarithmically with the dataset size.",
+   "next_query": "What is the exact formula for the maximum number of comparisons in binary search for N items, specifically log2(N) + 1 or ceil(log2(N + 1))?"
+  },
+  {
+   "query": "What is the exact formula for the maximum number of comparisons in binary search for N items, specifically log2(N) + 1 or ceil(log2(N + 1))?",
+   "shown": [
+    441,
+    443,
+    474,
+    473,
+    471
+   ],
+   "relevant": [
+    441
+   ],
+   "notes": "Binary search has a worst-case time complexity of O(log N), meaning the maximum number of comparisons grows logarithmically with the dataset size N. For a dataset of 1 million items, the maximum number of comparisons is approximately log2(1,000,000), which is about 20.",
+   "next_query": null
+  }
+ ],
+ "Pandas data structures": [
+  {
+   "query": "Pandas data structures",
+   "shown": [
+    295,
+    294,
+    298,
+    318,
+    303
+   ],
+   "relevant": [
+    295,
+    294,
+    298,
+    318
+   ],
+   "notes": "Pandas implements two main data structures: Series, a one-dimensional labeled array, and DataFrame, a two-dimensional labeled data structure consisting of columns and rows. A DataFrame can be thought of as a spreadsheet-like structure where each column represents a Series, and it supports heterogeneous data types. Pandas provides functionalities for data processing, including selection, filtering, slicing, sorting, merging, joining, and reshaping, and integrates well with libraries like NumPy.",
+   "next_query": null
+  }
+ ],
+ "string indexing and slicing in Python with examples": [
+  {
+   "query": "string indexing and slicing in Python with examples",
+   "shown": [
+    125,
+    123,
+    128,
+    336,
+    394
+   ],
+   "relevant": [
+    125,
+    123,
+    128,
+    336
+   ],
+   "notes": "String indexing in Python starts at 0 for the leftmost character and supports negative indices starting from -1 for the rightmost character. String slicing uses the syntax [start:end], where start is inclusive and end is exclusive; both are optional, defaulting to 0 and the string's length respectively. Strings are immutable, meaning they cannot be modified in place, so slicing creates a new string rather than altering the original.",
+   "next_query": null
+  }
+ ],
+ "Compare and contrast the functional differences between data definition language (DDL) and data manipulation language (DML) in database systems.": [
+  {
+   "query": "Compare and contrast the functional differences between data definition language (DDL) and data manipulation language (DML) in database systems.",
+   "shown": [
+    731,
+    784,
+    758,
+    733,
+    732
+   ],
+   "relevant": [
+    731,
+    784,
+    732
+   ],
+   "notes": "DDL is used to create, update, and delete storage structures (e.g., tables) in a database, while DML is used to create, update, and delete actual data within those structures. DDL examples include CREATE TABLE, whereas DML examples include UPDATE statements. DDL operates on the schema level, while DML operates on the data level.",
+   "next_query": null
+  }
+ ],
+ "Is MongoDB primarily used for analytical data processing in modern data systems?": [
+  {
+   "query": "Is MongoDB primarily used for analytical data processing in modern data systems?",
+   "shown": [
+    760,
+    769,
+    735,
+    780,
+    777
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Identify the core internet protocols that lack built-in authentication and encryption, making them vulnerable to spoofing and man-in-the-middle attacks.": [
+  {
+   "query": "Identify the core internet protocols that lack built-in authentication and encryption, making them vulnerable to spoofing and man-in-the-middle attacks.",
+   "shown": [
+    1306,
+    1296,
+    1298,
+    1302,
+    1336
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "formatting numbers with leading zeros and decimal precision in python": [
+  {
+   "query": "formatting numbers with leading zeros and decimal precision in python",
+   "shown": [
+    401,
+    141,
+    400,
+    140,
+    399
+   ],
+   "relevant": [
+    401,
+    141,
+    400,
+    140
+   ],
+   "notes": "Python formats numbers with leading zeros and decimal precision using format specifiers in f-strings (e.g., f'{value:08.4f}') or the format() method (e.g., '{:08.4f}'.format(value)). The '0' flag adds leading zeros, the width field sets minimum length, and the precision field (after a dot) sets decimal places for floating-point numbers (type 'f').",
+   "next_query": null
+  }
+ ],
+ "Compare the technical characteristics of SRAM and DRAM in terms of data access speed, manufacturing cost, and data retention capabilities.": [
+  {
+   "query": "Compare the technical characteristics of SRAM and DRAM in terms of data access speed, manufacturing cost, and data retention capabilities.",
+   "shown": [
+    567,
+    568,
+    565,
+    577,
+    564
+   ],
+   "relevant": [
+    567,
+    565,
+    564
+   ],
+   "notes": "SRAM is significantly faster than DRAM because it does not require a refresh cycle and uses a faster technology, though it is much more expensive and larger in area (requiring 4-6 transistors per bit). DRAM is slower due to the need for periodic refreshing of capacitors but is less expensive and has higher density, making it suitable for main memory. Both SRAM and DRAM are volatile, meaning they lose data when power is lost, but SRAM retains data as long as the machine is powered on without needing refresh cycles.",
+   "next_query": null
+  }
+ ],
+ "List all types of NoSQL databases mentioned and describe their primary use cases. Include details about the structure and scalability advantages of each type.": [
+  {
+   "query": "List all types of NoSQL databases mentioned and describe their primary use cases. Include details about the structure and scalability advantages of each type.",
+   "shown": [
+    795,
+    759,
+    762,
+    756,
+    736
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Does using synchronized methods in Java guarantee complete elimination of race conditions in multithreaded programs?": [
+  {
+   "query": "Does using synchronized methods in Java guarantee complete elimination of race conditions in multithreaded programs?",
+   "shown": [
+    696,
+    697,
+    612,
+    617,
+    695
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Explain how buffer overflows enable code injection and describe the defensive mechanisms that prevent such exploits, including how they address the underlying memory safety issues.": [
+  {
+   "query": "Explain how buffer overflows enable code injection and describe the defensive mechanisms that prevent such exploits, including how they address the underlying memory safety issues.",
+   "shown": [
+    1284,
+    1278,
+    1275,
+    1272,
+    1279
+   ],
+   "relevant": [
+    1284,
+    1278,
+    1275,
+    1272,
+    1279
+   ],
+   "notes": "Buffer overflows enable code injection by allowing attackers to overwrite stack data, such as return addresses or function pointers, redirecting program execution to malicious shellcode. Defensive mechanisms include stack canaries to detect overflows, Data Execution Prevention (DEP) to mark memory as non-executable, and Return-Oriented Programming (ROP) defenses to counter code reuse attacks. Safe coding practices like using bounds-checked functions (e.g., fgets, strncpy) and defensive programming principles are also critical to preventing these exploits.",
+   "next_query": null
+  }
+ ],
+ "How do programming languages handle the order of operations in mathematical expressions, and what role do parentheses play in modifying this order?": [
+  {
+   "query": "How do programming languages handle the order of operations in mathematical expressions, and what role do parentheses play in modifying this order?",
+   "shown": [
+    19,
+    678,
+    235,
+    17,
+    677
+   ],
+   "relevant": [
+    19,
+    235,
+    17,
+    677
+   ],
+   "notes": "Programming languages use operator precedence rules to determine the order of operations, where operators with higher precedence (like multiplication and exponentiation) are evaluated before those with lower precedence (like addition and subtraction). Parentheses have the highest precedence and are used to explicitly override default rules, forcing the enclosed expression to be evaluated first. Associativity rules further dictate the order when operators of the same precedence appear consecutively.",
+   "next_query": null
+  }
+ ],
+ "number of ACID properties ensured by database transaction manager": [
+  {
+   "query": "number of ACID properties ensured by database transaction manager",
+   "shown": [
+    753,
+    735,
+    782,
+    736,
+    759
+   ],
+   "relevant": [
+    753,
+    735,
+    782,
+    759
+   ],
+   "notes": "The transaction manager ensures four ACID properties: Atomicity, Consistency, Isolation, and Durability. Atomicity ensures a transaction is an indivisible unit that either fully commits or fully rolls back. Consistency ensures the database moves from one valid state to another. Isolation prevents interference between concurrent transactions, and Durability guarantees committed changes are permanent.",
+   "next_query": null
+  }
+ ],
+ "What advantages do UML diagrams provide in organizing modular programming concepts?": [
+  {
+   "query": "What advantages do UML diagrams provide in organizing modular programming concepts?",
+   "shown": [
+    817,
+    818,
+    680,
+    490,
+    744
+   ],
+   "relevant": [
+    817,
+    818,
+    744
+   ],
+   "notes": "UML diagrams provide advantages in organizing modular programming by offering visual representations that facilitate clear communication among developers and help capture requirements at a conceptual level. They support different perspectives (conceptual, specification, and implementation) to model real-world concepts, software components, and specific technology details, aiding in the design and implementation of modular systems. Additionally, UML is used in the physical design phase of relational database design to visualize relationships between database components, further supporting modular organization.",
+   "next_query": null
+  }
+ ],
+ "Identify all functions mentioned in the document that demonstrate mutability effects during parameter passing and describe the specific data types altered in each case.": [
+  {
+   "query": "Identify all functions mentioned in the document that demonstrate mutability effects during parameter passing and describe the specific data types altered in each case.",
+   "shown": [
+    76,
+    80,
+    332,
+    686,
+    685
+   ],
+   "relevant": [
+    80,
+    332
+   ],
+   "notes": "The document explains that Python uses pass-by-object-reference, where mutable objects (like lists) can be modified inside a function and those changes persist outside, while immutable objects (like strings) cannot be modified in place, so changes to them do not affect the original variable outside the function. Example 6.2 demonstrates this with a list of temperatures being successfully updated and a string unit variable failing to update its value after the function call.",
+   "next_query": null
+  }
+ ],
+ "List all programming examples provided in the document that illustrate edge case handling through return statements, including the conditions checked and the return values used.": [
+  {
+   "query": "List all programming examples provided in the document that illustrate edge case handling through return statements, including the conditions checked and the return values used.",
+   "shown": [
+    82,
+    83,
+    689,
+    84,
+    717
+   ],
+   "relevant": [
+    83,
+    84
+   ],
+   "notes": "The document provides two main examples of edge case handling via return statements. First, the `calc_mpg` function checks if `gallons` is 0 to avoid division by zero; if true, it returns -1, otherwise it calculates and returns the miles per gallon. Second, the `yarn_weight` function uses multiple return statements to handle specific integer inputs (0 through 5) returning corresponding yarn weights, and an `else` clause to return 'super bulky' for any other input.",
+   "next_query": null
+  }
+ ],
+ "comparison of high-level programming languages evolution phases from 1950s to present": [
+  {
+   "query": "comparison of high-level programming languages evolution phases from 1950s to present",
+   "shown": [
+    655,
+    659,
+    660,
+    654,
+    715
+   ],
+   "relevant": [
+    655,
+    659,
+    660,
+    654
+   ],
+   "notes": "High-level programming languages evolved through four main phases: Foundations (1950s-1972) including Fortran, COBOL, and LISP; Revolution (1972-1991) featuring C, Pascal, and Python; Evolution (1991-2000) with Java, C++, and Ruby; and Divergence (2000-Present) characterized by specialized languages like C#, Swift, and Kotlin. Early languages focused on specific domains like business (COBOL) or science (Fortran), while modern languages emphasize cross-platform compatibility, abstraction, and specific application domains like web development or data analysis.",
+   "next_query": null
+  }
+ ],
+ "What are the potential consequences of not using the if __name__ == \"__main__\": idiom in a Python module that contains executable code?": [
+  {
+   "query": "What are the potential consequences of not using the if __name__ == \"__main__\": idiom in a Python module that contains executable code?",
+   "shown": [
+    117,
+    103,
+    93,
+    104,
+    333
+   ],
+   "relevant": [
+    117,
+    103,
+    104,
+    333
+   ],
+   "notes": "The idiom `if __name__ == \"__main__\":` is used to prevent top-level code from executing as a side effect when a module is imported by another program. Without this idiom, any code at the top level of a module will run immediately upon import, potentially causing unintended output or errors in the importing program. When the module is run directly as a script, `__name__` is set to `\"__main__\"`, allowing the executable code to run only in that specific context.",
+   "next_query": null
+  }
+ ],
+ "If a DataFrame column has 5 missing entries out of 100 rows, what percentage of data is missing after using fillna()?": [
+  {
+   "query": "If a DataFrame column has 5 missing entries out of 100 rows, what percentage of data is missing after using fillna()?",
+   "shown": [
+    306,
+    308,
+    319,
+    309,
+    348
+   ],
+   "relevant": [
+    306,
+    308,
+    319,
+    309,
+    348
+   ],
+   "notes": "The fillna() function replaces missing (Null) values with a specified substitute value, but it does not change the count of missing entries or the percentage of missing data in the dataset. The percentage of missing data is calculated based on the original number of missing entries (5 out of 100) before the fillna() operation is applied.",
+   "next_query": null
+  }
+ ],
+ "Identify the sorting algorithm that utilizes a binary heap data structure with linear-time heap construction as an optimization.": [
+  {
+   "query": "Identify the sorting algorithm that utilizes a binary heap data structure with linear-time heap construction as an optimization.",
+   "shown": [
+    452,
+    473,
+    425,
+    474,
+    463
+   ],
+   "relevant": [
+    452,
+    425,
+    463
+   ],
+   "notes": "The sorting algorithm that utilizes a binary heap data structure is Heapsort. An optimization in Heapsort involves building the binary heap in linear time, O(N), by arranging the input array and repeatedly calling a function to transform it into a heap, rather than adding elements one by one which would take O(N log N). This linear-time construction makes the overall process asymptotically faster than naive heap construction.",
+   "next_query": null
+  }
+ ],
+ "What are the main roles and key events in the Scrum framework?": [
+  {
+   "query": "What are the main roles and key events in the Scrum framework?",
+   "shown": [
+    839,
+    837,
+    869,
+    877,
+    937
+   ],
+   "relevant": [
+    839
+   ],
+   "notes": "The Scrum framework involves three main roles: the Scrum Master (runs Scrum and helps with theory/practice), the Product Owner (manages the product backlog and goals), and the Development Team (implied as the group executing the sprint). Key events include Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective, all occurring within fixed-length iterations called Sprints (1-4 weeks).",
+   "next_query": null
+  }
+ ],
+ "What is the difference between XML and relational data in terms of data modeling?": [
+  {
+   "query": "What is the difference between XML and relational data in terms of data modeling?",
+   "shown": [
+    758,
+    733,
+    759,
+    788,
+    792
+   ],
+   "relevant": [
+    758,
+    733
+   ],
+   "notes": "XML data is hierarchical and self-describing, whereas relational data uses a flat structure of tables with relationships. Relational models require expensive joins and normalization, which can increase complexity and limit support for behaviors or multimedia, while XML natively supports hierarchical structures without these constraints.",
+   "next_query": null
+  }
+ ],
+ "What are the key differences in data warehouses and data lakes?": [
+  {
+   "query": "What are the key differences in data warehouses and data lakes?",
+   "shown": [
+    764,
+    768,
+    767,
+    766,
+    769
+   ],
+   "relevant": [
+    764,
+    768,
+    767,
+    769
+   ],
+   "notes": "Data warehouses are subject-oriented, integrated, time-variant, and nonvolatile repositories of processed relational data designed for business decision-making using batch reporting and BI. In contrast, data lakes store massive amounts of raw structured, semi-structured, and unstructured data without a predefined schema (schema-on-read), supporting low-cost storage and advanced analytics like machine learning for data scientists. Key differences include data type (relational vs. nonrelational), schema application (write vs. read), storage cost, and primary users (decision-makers vs. data scientists).",
+   "next_query": null
+  }
+ ],
+ "What does Python's help() method allow users to do?": [
+  {
+   "query": "What does Python's help() method allow users to do?",
+   "shown": [
+    114,
+    117,
+    215,
+    13,
+    257
+   ],
+   "relevant": [
+    117
+   ],
+   "notes": "The help() function in Python allows users to look up documentation for modules. This documentation is generated from the docstrings associated with the modules.",
+   "next_query": null
+  }
+ ],
+ "Which technology is used for secure ownership tracking in hybrid applications?": [
+  {
+   "query": "Which technology is used for secure ownership tracking in hybrid applications?",
+   "shown": [
+    963,
+    962,
+    1188,
+    1163,
+    1174
+   ],
+   "relevant": [
+    963,
+    962
+   ],
+   "notes": "Hybrid applications combine Web 2.0 and Web 3.0 architectures, where Web 2.0 handles high-rate-change workflows and Web 3.0 manages secure ownership tracking via distributed ledgers like blockchain. Specifically, Non-Fungible Tokens (NFTs) are used on blockchains to create unique digital identifiers for assets, enabling users to prove and transfer ownership securely.",
+   "next_query": null
+  }
+ ],
+ "Why are Java and Python important for mission-critical applications in industries such as finance and healthcare?": [
+  {
+   "query": "Why are Java and Python important for mission-critical applications in industries such as finance and healthcare?",
+   "shown": [
+    664,
+    90,
+    352,
+    704,
+    492
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Which Python statement shows the docstring for a specific function?": [
+  {
+   "query": "Which Python statement shows the docstring for a specific function?",
+   "shown": [
+    118,
+    312,
+    323,
+    64,
+    117
+   ],
+   "relevant": [
+    118,
+    312,
+    64
+   ],
+   "notes": "The `help(function_name)` statement displays the docstring for a specific function. Docstrings are documentation strings written as the first statement in a function definition (after the colon) to describe the function's task. They are typically multi-line strings used to generate official documentation.",
+   "next_query": null
+  }
+ ],
+ "Does using the global keyword in Python allow a function to modify a global variable?": [
+  {
+   "query": "Does using the global keyword in Python allow a function to modify a global variable?",
+   "shown": [
+    74,
+    332,
+    71,
+    75,
+    89
+   ],
+   "relevant": [
+    74,
+    71,
+    75
+   ],
+   "notes": "The global keyword in Python allows a function to modify a global variable by declaring the variable with 'global' inside the function. Without this declaration, the function treats the variable as local, preventing modification of the global variable. This mechanism enables functions to edit global variables, though limiting scope is generally recommended for maintainability.",
+   "next_query": null
+  }
+ ],
+ "List the two primary benefits of the way dynamic access memory is organized.": [
+  {
+   "query": "List the two primary benefits of the way dynamic access memory is organized.",
+   "shown": [
+    565,
+    581,
+    621,
+    580,
+    597
+   ],
+   "relevant": [
+    621
+   ],
+   "notes": "The two primary benefits of dynamic access memory organization are: 1) It allows programs to be loaded and executed without needing to be contiguous in memory, and 2) It enables the sharing of common library packages among multiple processes to save memory space.",
+   "next_query": null
+  }
+ ],
+ "How does the binary search achieve the efficiency of O(log N)?": [
+  {
+   "query": "How does the binary search achieve the efficiency of O(log N)?",
+   "shown": [
+    449,
+    232,
+    474,
+    441,
+    423
+   ],
+   "relevant": [
+    449,
+    232,
+    441
+   ],
+   "notes": "Binary search achieves O(log N) efficiency by repeatedly dividing the search space in half during each step, discarding half of the remaining elements. This halving process means the number of operations grows logarithmically with the input size N, unlike sequential search which is O(N). This efficiency relies on the data being sorted and accessible by index (e.g., in an array) to quickly locate the middle element.",
+   "next_query": null
+  }
+ ],
+ "What packages must be installed to use Bootstrap and Web3 in a React app?": [
+  {
+   "query": "What packages must be installed to use Bootstrap and Web3 in a React app?",
+   "shown": [
+    1031,
+    1006,
+    1037,
+    1030,
+    1051
+   ],
+   "relevant": [
+    1031,
+    1006,
+    1037,
+    1030
+   ],
+   "notes": "To use Bootstrap and Web3 in a React app, you must install the following packages: 'bootstrap@4.6.0', 'reactstrap@8.9.0' (or 'react-bootstrap'), and 'web3@1.2.2'. These are installed using npm commands within the project directory.",
+   "next_query": null
+  }
+ ],
+ "Reading vs. Writing files in Python": [
+  {
+   "query": "Reading vs. Writing files in Python",
+   "shown": [
+    264,
+    269,
+    345,
+    286,
+    265
+   ],
+   "relevant": [
+    264,
+    269,
+    345,
+    286,
+    265
+   ],
+   "notes": "Python uses the open() function to read or write files, with 'r' as the default read mode and 'w' for writing (which overwrites existing files). Reading methods include read() for entire contents, readline() for single lines, and readlines() for all lines as a list. Writing requires the 'w' or 'a' mode, and changes are only saved after closing the file with close() or using a context manager. Exceptions like FileNotFoundError occur if the file does not exist during reading.",
+   "next_query": null
+  }
+ ],
+ "Explain how process synchronization works in process management.": [
+  {
+   "query": "Explain how process synchronization works in process management.",
+   "shown": [
+    618,
+    696,
+    617,
+    641,
+    596
+   ],
+   "relevant": [
+    696,
+    617,
+    596
+   ],
+   "notes": "Process synchronization ensures orderly access to shared resources by coordinating threads to avoid race conditions. It is implemented using mechanisms like locks (for mutual exclusion), condition variables (for waiting on specific states), semaphores, and barriers. Critical sections are code blocks where synchronization is essential, and improper use can lead to issues like deadlocks, starvation, or busy waiting.",
+   "next_query": null
+  }
+ ],
+ "In the Pandas library, does the tail (n) function return the last n rows if a value is not passed?": [
+  {
+   "query": "In the Pandas library, does the tail (n) function return the last n rows if a value is not passed?",
+   "shown": [
+    300,
+    319,
+    303,
+    306,
+    304
+   ],
+   "relevant": [
+    300
+   ],
+   "notes": "The tail(n) function in Pandas returns the last n rows of a DataFrame. If no value is passed to the function, it defaults to showing the last 5 rows.",
+   "next_query": null
+  }
+ ],
+ "Identify the object that NumPy uses to enable efficient manipulation of homogeneous multidimensional arrays.": [
+  {
+   "query": "Identify the object that NumPy uses to enable efficient manipulation of homogeneous multidimensional arrays.",
+   "shown": [
+    292,
+    293,
+    294,
+    318,
+    347
+   ],
+   "relevant": [
+    292,
+    318
+   ],
+   "notes": "NumPy uses the ndarray object to enable efficient manipulation of homogeneous multidimensional arrays. This object allows for the creation of arrays with any number of dimensions and supports elements of various numeric data types, offering computational and memory efficiency.",
+   "next_query": null
+  }
+ ],
+ "State the correct order of the phases of the Waterfall model for software development.": [
+  {
+   "query": "State the correct order of the phases of the Waterfall model for software development.",
+   "shown": [
+    831,
+    830,
+    870,
+    873,
+    835
+   ],
+   "relevant": [
+    830
+   ],
+   "notes": "The Waterfall model is a continuous prescriptive process where phases flow sequentially like water. The correct order of phases is: Requirements (gathered and analyzed), Design (complete system design), Implementation (coding), Testing (final testing), and Deployment.",
+   "next_query": null
+  }
+ ],
+ "Explain the condition of a stack overflow in recursion.": [
+  {
+   "query": "Explain the condition of a stack overflow in recursion.",
+   "shown": [
+    688,
+    1274,
+    226,
+    949,
+    342
+   ],
+   "relevant": [
+    688,
+    949
+   ],
+   "notes": "A stack overflow in recursion occurs when a function calls itself infinitely without a proper base case to terminate the process, causing the call stack to run out of memory. To prevent this, programmers must ensure recursive functions have a well-defined base case that stops the recursion and a recursive step that progresses toward that base case.",
+   "next_query": null
+  }
+ ],
+ "How many parameters can the functions in the Python programming language have, and how should they be called to avoid errors?": [
+  {
+   "query": "How many parameters can the functions in the Python programming language have, and how should they be called to avoid errors?",
+   "shown": [
+    77,
+    91,
+    100,
+    332,
+    88
+   ],
+   "relevant": [
+    77,
+    91,
+    332,
+    88
+   ],
+   "notes": "Python functions can have any number of parameters. To avoid errors, function calls must provide the correct number of arguments in the correct order, unless default values are used. Errors occur if positional arguments are placed after keyword arguments or if the number of arguments does not match the required parameters (unless defaults cover the difference).",
+   "next_query": null
+  }
+ ],
+ "Provide all the registers of assembly language program.": [
+  {
+   "query": "Provide all the registers of assembly language program.",
+   "shown": [
+    559,
+    558,
+    562,
+    560,
+    556
+   ],
+   "relevant": [
+    558
+   ],
+   "notes": "The x86 architecture includes 16 general-purpose registers: RAX, RBX, RCX, RDX, RSI, RDI, RSP, RBP, R8 through R15. These registers have backward-compatible aliases for 32-bit (e.g., EAX) and 16-bit (e.g., AX) operations, and can be accessed in 8-bit segments (e.g., AL, AH). Additionally, there are separate sets of registers for floating-point and vector operations.",
+   "next_query": null
+  }
+ ],
+ "Three stages of the compilation process in HLLs": [
+  {
+   "query": "Three stages of the compilation process in HLLs",
+   "shown": [
+    713,
+    700,
+    715,
+    701,
+    711
+   ],
+   "relevant": [
+    701
+   ],
+   "notes": "The compilation process in High-Level Languages consists of three main stages: the front end (code analysis), the middle end (code optimization), and the back end (code generation). The front end handles lexical analysis, syntax analysis, semantic analysis, and symbol table management. The middle end focuses on optimizing the code for execution time and memory usage. The back end is responsible for generating the target machine code.",
+   "next_query": null
+  }
+ ],
+ "What is a lambda function in Python?": [
+  {
+   "query": "What is a lambda function in Python?",
+   "shown": [
+    487,
+    78,
+    117,
+    353,
+    378
+   ],
+   "relevant": [
+    487
+   ],
+   "notes": "A lambda function in Python is an anonymous function defined using the 'lambda' keyword, typically taking arguments and returning a result without a formal 'def' statement. It is often used for short, simple operations, such as incrementing a value (e.g., lambda x: x+1).",
+   "next_query": null
+  }
+ ],
+ "How do binary search trees and binary heaps differ in structure and application, and how do graphs complement these data structures in real-world scenarios like disaster response and contact tracing?": [
+  {
+   "query": "How do binary search trees and binary heaps differ in structure and application, and how do graphs complement these data structures in real-world scenarios like disaster response and contact tracing?",
+   "shown": [
+    425,
+    465,
+    426,
+    422,
+    475
+   ],
+   "relevant": [
+    425,
+    465,
+    426,
+    422
+   ],
+   "notes": "Binary search trees organize elements hierarchically with a left-to-right sorted property, making them ideal for implementing sets and maps. Binary heaps, another hierarchical structure, maintain a priority property where the root is greater than or equal to its children, making them the standard implementation for priority queues. Graphs complement these by explicitly modeling relationships between elements (vertices and edges) rather than just organizing data, which is crucial for real-world scenarios like disaster response (tracking sensor data and social networks) and contact tracing (mapping person-to-person contacts).",
+   "next_query": null
+  }
+ ],
+ "Does server virtualization enable the creation of VMs, with each behaving like a physical computer, by using a hypervisor?": [
+  {
+   "query": "Does server virtualization enable the creation of VMs, with each behaving like a physical computer, by using a hypervisor?",
+   "shown": [
+    636,
+    590,
+    1093,
+    1092,
+    643
+   ],
+   "relevant": [
+    636,
+    590,
+    1092
+   ],
+   "notes": "Server virtualization uses a hypervisor (or virtual machine monitor) to create virtual machines (VMs) that behave like physical computers by emulating hardware components such as CPUs, memory, and storage. The hypervisor sits between the physical hardware and the operating systems, allocating resources and ensuring isolation between multiple VMs running concurrently on a single physical machine.",
+   "next_query": null
+  }
+ ],
+ "Describe how the range() function helps in iterating a for loop.": [
+  {
+   "query": "Describe how the range() function helps in iterating a for loop.",
+   "shown": [
+    41,
+    160,
+    47,
+    151,
+    56
+   ],
+   "relevant": [
+    41,
+    56
+   ],
+   "notes": "The range() function generates a sequence of integers defined by a start value, an end value (exclusive), and an optional step size. It is commonly used in for loops to control the number of iterations, allowing the loop to run a specific number of times or with a specific increment pattern.",
+   "next_query": null
+  }
+ ],
+ "What are some of the object types in Python that cannot be modified after creation?": [
+  {
+   "query": "What are some of the object types in Python that cannot be modified after creation?",
+   "shown": [
+    405,
+    410,
+    80,
+    127,
+    407
+   ],
+   "relevant": [
+    410,
+    80,
+    127,
+    407
+   ],
+   "notes": "In Python, objects like strings, tuples, and numbers are immutable, meaning they cannot be modified after creation. In contrast, objects like lists are mutable and can be changed after creation. When a function modifies a mutable object, the changes persist outside the function, but modifications to immutable objects do not affect the original object outside the function.",
+   "next_query": null
+  }
+ ],
+ "What is the importance of Unified Modeling Language in requirements modeling?": [
+  {
+   "query": "What is the importance of Unified Modeling Language in requirements modeling?",
+   "shown": [
+    835,
+    817,
+    836,
+    869,
+    680
+   ],
+   "relevant": [
+    817,
+    869
+   ],
+   "notes": "Unified Modeling Language (UML) is a visual modeling language used to capture the results of software analysis and design. In requirements modeling specifically, UML is used to create conceptual diagrams (like class diagrams) that describe real-world concepts and associations to answer 'What will the system do?' without considering implementation details, thereby facilitating clear communication among developers.",
+   "next_query": "What are the specific benefits of using UML for requirements modeling compared to other methods?"
+  },
+  {
+   "query": "What are the specific benefits of using UML for requirements modeling compared to other methods?",
+   "shown": [
+    818,
+    744,
+    833,
+    875,
+    877
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "What are the five phases of relational database design (RDD)?": [
+  {
+   "query": "What are the five phases of relational database design (RDD)?",
+   "shown": [
+    744,
+    789,
+    787,
+    741,
+    747
+   ],
+   "relevant": [
+    744
+   ],
+   "notes": "Relational Database Design (RDD) consists of five phases: 1) Requirements analysis, 2) Logical design, 3) Physical design, 4) Implementation, and 5) Monitoring and maintenance.",
+   "next_query": null
+  }
+ ],
+ "Who operates the nodes in the Tor network?": [
+  {
+   "query": "Who operates the nodes in the Tor network?",
+   "shown": [
+    1262,
+    1263,
+    1264,
+    1261,
+    1292
+   ],
+   "relevant": [
+    1262,
+    1261
+   ],
+   "notes": "The Tor network relies on nodes known as 'onion routers' that are operated by volunteers located worldwide. Users can also become volunteers by downloading the Tor browser bundle or joining the network directly.",
+   "next_query": null
+  }
+ ],
+ "Explain the role of cache in determining a computer’s average memory access time.": [
+  {
+   "query": "Explain the role of cache in determining a computer’s average memory access time.",
+   "shown": [
+    584,
+    570,
+    585,
+    564,
+    576
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Give some examples of magic methods for operator overloading in python.": [
+  {
+   "query": "Give some examples of magic methods for operator overloading in python.",
+   "shown": [
+    207,
+    208,
+    209,
+    341,
+    215
+   ],
+   "relevant": [
+    207,
+    208,
+    209,
+    215
+   ],
+   "notes": "Magic methods in Python are special methods starting and ending with double underscores (dunder methods) used to customize behavior. For operator overloading, arithmetic operators map to methods like __add__, __sub__, __mul__, etc., while comparison operators map to __lt__, __gt__, __eq__, etc. These methods allow user-defined classes to behave like built-in types when used with operators.",
+   "next_query": null
+  }
+ ],
+ "What are all of the kinds of object files that relate to the executable and linkable module format?": [
+  {
+   "query": "What are all of the kinds of object files that relate to the executable and linkable module format?",
+   "shown": [
+    502,
+    503,
+    501,
+    520,
+    554
+   ],
+   "relevant": [
+    502
+   ],
+   "notes": "The Executable and Linkable Module (ELF) format includes three kinds of object files: Relocatable Object Files (.o), which contain code and data for combining with other files; Executable Object Files (.out), which can be copied directly into memory for execution; and Shared Object Files (.so), which are relocatable files used for dynamic linking. All three follow the ELF standard binary format.",
+   "next_query": null
+  }
+ ],
+ "What are the high-level language compilers that are implemented in the C language?": [
+  {
+   "query": "What are the high-level language compilers that are implemented in the C language?",
+   "shown": [
+    485,
+    700,
+    524,
+    491,
+    667
+   ],
+   "relevant": [
+    485,
+    667
+   ],
+   "notes": "High-level language compilers, such as those for Python, Java, and C#, are implemented in middle-level languages like C. This is because C provides the necessary low-level access to hardware and memory management required to build these compilers.",
+   "next_query": null
+  }
+ ],
+ "Advantages and disadvantages of a virtual data warehouse": [
+  {
+   "query": "Advantages and disadvantages of a virtual data warehouse",
+   "shown": [
+    767,
+    766,
+    764,
+    768,
+    790
+   ],
+   "relevant": [
+    767,
+    766
+   ],
+   "notes": "A virtual data warehouse is built as a set of SQL views on top of operational data sources or physical data marts, using metadata for schema mapping and query reformulation. Its main disadvantages are the extra processing load on underlying operational systems and the inability to track historical data. It provides a single point of access without storing physical data.",
+   "next_query": null
+  }
+ ],
+ "Is the ALU used after the instruction is written in words or when it is written in 1s and 0s?": [
+  {
+   "query": "Is the ALU used after the instruction is written in words or when it is written in 1s and 0s?",
+   "shown": [
+    536,
+    482,
+    579,
+    535,
+    520
+   ],
+   "relevant": [
+    536,
+    482
+   ],
+   "notes": "The ALU is used after an instruction has been fetched from memory and decoded from its binary form (1s and 0s) into a meaningful operation. Computers only execute machine code, which consists of binary patterns, not human-readable words; assembly language (words) is translated into this binary format by an assembler before the CPU and ALU can process it.",
+   "next_query": null
+  }
+ ],
+ "List all the commands used to generate tanzu-key-pair in AWS.": [
+  {
+   "query": "List all the commands used to generate tanzu-key-pair in AWS.",
+   "shown": [
+    1131,
+    1130,
+    1132,
+    1134,
+    1128
+   ],
+   "relevant": [
+    1131
+   ],
+   "notes": "The command to generate the RSA key pair named 'tanzu-key-pair' in AWS is: aws ec2 create-key-pair --key-name tanzu-key-pair --key-type rsa --query 'KeyMaterial' --output text > tanzu-key-pair.pem.",
+   "next_query": null
+  }
+ ],
+ "How do \"extensibility\" and  \"flexibility\" differ in a software system?": [
+  {
+   "query": "How do \"extensibility\" and  \"flexibility\" differ in a software system?",
+   "shown": [
+    808,
+    868,
+    900,
+    856,
+    1228
+   ],
+   "relevant": [
+    808,
+    868
+   ],
+   "notes": "Extensibility is defined as the measure of the work and cost required to add new features to software, whereas flexibility is the measure of the work and cost required to make changes to a system when requirements change.",
+   "next_query": null
+  }
+ ],
+ "What is the specific type of search that allows users to narrow results by selecting multiple filters on e-commerce websites?": [
+  {
+   "query": "What is the specific type of search that allows users to narrow results by selecting multiple filters on e-commerce websites?",
+   "shown": [
+    1005,
+    305,
+    778,
+    164,
+    434
+   ],
+   "relevant": [
+    1005
+   ],
+   "notes": "The specific type of search that allows users to narrow results by selecting multiple filters on e-commerce websites is called 'faceted search'. This was identified in the context of the SwiftShop case study, where filters were added for attributes like price, size, and brand.",
+   "next_query": null
+  }
+ ],
+ "List the ten steps in designing parallel computing programs.": [
+  {
+   "query": "List the ten steps in designing parallel computing programs.",
+   "shown": [
+    514,
+    513,
+    512,
+    529,
+    510
+   ],
+   "relevant": [
+    514,
+    513
+   ],
+   "notes": "The ten steps for designing parallel computing programs are: 1) Understand the problem, 2) Partition the problem into discrete chunks, 3) Identify communication needs, 4) Synchronize work sequences, 5) Identify data dependencies, 6) Perform load balancing, 7) Establish granularity, 8) Manage I/O operations, 9) Debug the parallel code, and 10) Analyze and tune program performance.",
+   "next_query": null
+  }
+ ],
+ "Can a minimum spanning tree algorithm be used to solve the municipal broadband planning problem?": [
+  {
+   "query": "Can a minimum spanning tree algorithm be used to solve the municipal broadband planning problem?",
+   "shown": [
+    446,
+    447,
+    448,
+    471,
+    455
+   ],
+   "relevant": [
+    446,
+    447,
+    448,
+    455
+   ],
+   "notes": "Yes, a minimum spanning tree (MST) algorithm can solve the municipal broadband planning problem by modeling it as finding the lowest-cost way to connect all vertices in a graph. Standard MST algorithms like Kruskal's and Prim's work for edge-weighted graphs, but if the problem involves vertex weights (costs to install nodes directly), it can be solved by reducing the problem to an MST problem using a reduction algorithm that adds a virtual vertex connected to all addresses. The primary challenge in municipal broadband is often political rather than algorithmic, though algorithms can help visualize access and ensure equitable distribution.",
+   "next_query": null
+  }
+ ],
+ "What are the tools that support experimental analysis by identifying resource-heavy functions in algorithm design and analysis?": [
+  {
+   "query": "What are the tools that support experimental analysis by identifying resource-heavy functions in algorithm design and analysis?",
+   "shown": [
+    476,
+    435,
+    466,
+    469,
+    436
+   ],
+   "relevant": [
+    435,
+    436
+   ],
+   "notes": "Experimental analysis is a runtime analysis technique used to evaluate an algorithm's efficiency by measuring its actual execution time and resource consumption. The primary tool that supports this analysis by identifying resource-heavy functions is a 'profiler,' which generates visualizations like flame graphs to show resource utilization by program parts. Profilers help diagnose performance bugs and identify code consuming unusually large amounts of computation time or system resources.",
+   "next_query": null
+  }
+ ],
+ "Who handles trade confirmation and reconciliation in a financial trading business model?": [
+  {
+   "query": "Who handles trade confirmation and reconciliation in a financial trading business model?",
+   "shown": [
+    1060,
+    1127,
+    1105,
+    1049,
+    1138
+   ],
+   "relevant": [
+    1060
+   ],
+   "notes": "In a financial instruments trading business model, the back-office operations team is responsible for handling trade confirmation and reconciliation. This role is distinct from traders, sales, and risk management, focusing on processing and settling trades.",
+   "next_query": null
+  }
+ ],
+ "Explain how file system architectures, such as those used in UNIX-like systems and Windows, organize and manage data.": [
+  {
+   "query": "Explain how file system architectures, such as those used in UNIX-like systems and Windows, organize and manage data.",
+   "shown": [
+    626,
+    648,
+    649,
+    587,
+    625
+   ],
+   "relevant": [
+    626,
+    625
+   ],
+   "notes": "UNIX-like systems use inodes to store file metadata (excluding names) and directories to map names to inodes, supporting hierarchical structures. Windows uses a different architecture where directories contain entries with file names, attributes, and locations, often utilizing FAT or NTFS structures. Both systems manage data by organizing files into directories, handling attributes, and ensuring efficient disk space usage and access.",
+   "next_query": "Explain the specific data structures and management techniques used in Windows file systems (e.g., FAT, NTFS) compared to UNIX inodes."
+  },
+  {
+   "query": "Explain the specific data structures and management techniques used in Windows file systems (e.g., FAT, NTFS) compared to UNIX inodes.",
+   "shown": [
+    629,
+    647,
+    640,
+    633,
+    634
+   ],
+   "relevant": [
+    629,
+    633,
+    634
+   ],
+   "notes": "UNIX-like systems use inodes to store file metadata (size, permissions, ownership) while directories map names to these inodes, supporting hierarchical structures. Windows utilizes ACLs for access control and employs file systems like FAT or NTFS, with NTFS using journaling for data integrity. Both systems manage data through directory hierarchies, attribute handling, and strategies for efficient disk space usage and recovery.",
+   "next_query": null
+  }
+ ],
+ "Explain why it is important to have an ASCII code across all machines.": [
+  {
+   "query": "Explain why it is important to have an ASCII code across all machines.",
+   "shown": [
+    551,
+    524,
+    395,
+    582,
+    531
+   ],
+   "relevant": [
+    551
+   ],
+   "notes": "ASCII is a standardized 7-bit (extended to 8-bit) code that assigns unique binary numbers to characters, ensuring consistent representation across different machines. Its importance lies in enabling interoperability, allowing computers of various brands, specifications, and sizes to communicate and work together effectively. This standardization was crucial before the existence of personal computers and remains foundational for modern text encoding.",
+   "next_query": null
+  }
+ ],
+ "Differentiate the role of the continue statement and the loop else statement in loops.": [
+  {
+   "query": "Differentiate the role of the continue statement and the loop else statement in loops.",
+   "shown": [
+    53,
+    51,
+    56,
+    36,
+    330
+   ],
+   "relevant": [
+    53,
+    51,
+    56,
+    330
+   ],
+   "notes": "The 'continue' statement skips the remainder of the current loop iteration and proceeds to the next iteration without exiting the loop. The 'loop else' statement executes only if the loop completes its normal execution without being interrupted by a 'break' statement.",
+   "next_query": null
+  }
+ ],
+ "Compare the centralized client-server structure of Web 2.0 with the decentralized, peer-to-peer framework of Web 3.0.": [
+  {
+   "query": "Compare the centralized client-server structure of Web 2.0 with the decentralized, peer-to-peer framework of Web 3.0.",
+   "shown": [
+    955,
+    945,
+    956,
+    1045,
+    963
+   ],
+   "relevant": [
+    955,
+    945,
+    956,
+    963
+   ],
+   "notes": "Web 2.0 utilizes a centralized client-server architecture where companies own data and code, often employing MVC patterns and SPAs. In contrast, Web 3.0 shifts to a decentralized, peer-to-peer framework where devices share data and processing without a central server, utilizing smart contracts and blockchains for trust and collective data ownership. A hybrid model exists where Web 2.0 handles user interface and account management while Web 3.0 manages specific decentralized features like NFT ownership.",
+   "next_query": null
+  }
+ ],
+ "Do pointers in C++ demonstrate high-level memory management?": [
+  {
+   "query": "Do pointers in C++ demonstrate high-level memory management?",
+   "shown": [
+    496,
+    493,
+    521,
+    671,
+    658
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Role of Semaphore in Process management": [
+  {
+   "query": "Role of Semaphore in Process management",
+   "shown": [
+    596,
+    617,
+    642,
+    612,
+    615
+   ],
+   "relevant": [
+    617,
+    642,
+    615
+   ],
+   "notes": "A semaphore is a data type used by the OS to control access to a resource, functioning similarly to a lock but allowing multiple threads to access a finite number of resources. It is a key synchronization mechanism used to coordinate concurrent activities, prevent race conditions, and manage critical sections where only one thread can execute at a time.",
+   "next_query": null
+  }
+ ],
+ "Break vs. Continue statements in loop control flow, Python.": [
+  {
+   "query": "Break vs. Continue statements in loop control flow, Python.",
+   "shown": [
+    51,
+    49,
+    36,
+    53,
+    681
+   ],
+   "relevant": [
+    51,
+    49,
+    36,
+    53
+   ],
+   "notes": "In Python, the 'break' statement immediately exits the loop entirely, while the 'continue' statement skips the remaining code in the current iteration and proceeds to the next iteration. The 'break' statement is often used with a 'loop else' block, where the 'else' block executes only if the loop completes normally without being interrupted by 'break'. Both statements can be used in 'for' and 'while' loops to control flow.",
+   "next_query": null
+  }
+ ],
+ "Is the multimedia DBMS providing storage of multimedia data?": [
+  {
+   "query": "Is the multimedia DBMS providing storage of multimedia data?",
+   "shown": [
+    735,
+    786,
+    734,
+    788,
+    789
+   ],
+   "relevant": [
+    735,
+    786
+   ],
+   "notes": "A multimedia DBMS is a specific type of database management system designed to provide storage for multimedia data, including text, images, audio, video, and 3-D games. It is also characterized by providing content-based query facilities to manage this unstructured information.",
+   "next_query": null
+  }
+ ],
+ "List the three capabilities of an enterprise manufacturing unit.": [
+  {
+   "query": "List the three capabilities of an enterprise manufacturing unit.",
+   "shown": [
+    892,
+    912,
+    913,
+    1213,
+    891
+   ],
+   "relevant": [
+    892,
+    891
+   ],
+   "notes": "The text identifies typical enterprise capabilities within various business units, including manufacturing. The specific capabilities listed for the manufacturing unit are: Asset management, Planning, Private service, Product development, Tracking, and Field management. Other units like corporate and technology have their own distinct sets of capabilities.",
+   "next_query": null
+  }
+ ],
+ "List the five key stages of data science life cycle.": [
+  {
+   "query": "List the five key stages of data science life cycle.",
+   "shown": [
+    289,
+    347,
+    288,
+    317,
+    729
+   ],
+   "relevant": [
+    289,
+    347,
+    317
+   ],
+   "notes": "The data science life cycle consists of four stages: data acquisition, data exploration, data analysis, and reporting. Data acquisition involves collecting data, data exploration includes cleaning and visualization, data analysis generates insights or models, and reporting shares results with stakeholders.",
+   "next_query": null
+  }
+ ],
+ "Does alphabetical sorting of data speed up a search for a name in SQL?": [
+  {
+   "query": "Does alphabetical sorting of data speed up a search for a name in SQL?",
+   "shown": [
+    748,
+    449,
+    473,
+    433,
+    423
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Determine the applications of using OLAP in Business Intelligence.": [
+  {
+   "query": "Determine the applications of using OLAP in Business Intelligence.",
+   "shown": [
+    769,
+    764,
+    790,
+    796,
+    735
+   ],
+   "relevant": [
+    769,
+    735
+   ],
+   "notes": "OLAP is a computer-based approach used in Business Intelligence to analyze large volumes of data by providing a multidimensional view, allowing users to aggregate data across dimensions like time, location, product, and customer. It enables complex analysis to extract hidden trends and relationships that are not visible in traditional two-dimensional views, supporting tactical and strategic decision-making.",
+   "next_query": null
+  }
+ ],
+ "How do range(1, 5) and range(1, 5, 2) differ in output pattern?": [
+  {
+   "query": "How do range(1, 5) and range(1, 5, 2) differ in output pattern?",
+   "shown": [
+    42,
+    41,
+    43,
+    48,
+    56
+   ],
+   "relevant": [
+    41,
+    56
+   ],
+   "notes": "The range(1, 5) function generates a sequence starting at 1 and ending before 5 with a default step of 1, resulting in the output: 1, 2, 3, 4. The range(1, 5, 2) function uses a step size of 2, generating the sequence: 1, 3.",
+   "next_query": null
+  }
+ ],
+ "Can race conditions occur if shared data is not protected during parallel execution?": [
+  {
+   "query": "Can race conditions occur if shared data is not protected during parallel execution?",
+   "shown": [
+    696,
+    512,
+    666,
+    617,
+    612
+   ],
+   "relevant": [
+    696,
+    512,
+    666,
+    617,
+    612
+   ],
+   "notes": "Race conditions occur when shared data is accessed by multiple threads without proper synchronization, leading to outcomes dependent on the timing of execution. Shared memory models require mechanisms like locks, semaphores, and critical sections to prevent these issues, while unsynchronized access can result in data corruption or inconsistent states. Synchronization tools ensure mutual exclusion and data consistency during parallel execution.",
+   "next_query": null
+  }
+ ],
+ "What architectures in multiprocessor systems are supported by OS?": [
+  {
+   "query": "What architectures in multiprocessor systems are supported by OS?",
+   "shown": [
+    597,
+    641,
+    646,
+    649,
+    602
+   ],
+   "relevant": [
+    597
+   ],
+   "notes": "In multiprocessor systems, primary memory is classified into three architectures: Uniform Memory Access (UMA), Non-Uniform Memory Access (NUMA), and Cache-Only Memory Architecture (COMA). UMA uses a single memory controller for equal access times, NUMA uses different controllers causing variable access times, and COMA uses multiple interconnected processing nodes with local caches.",
+   "next_query": null
+  }
+ ],
+ "How do logical operators enhance the flexibility of decision-making in a program?": [
+  {
+   "query": "How do logical operators enhance the flexibility of decision-making in a program?",
+   "shown": [
+    12,
+    32,
+    3,
+    676,
+    680
+   ],
+   "relevant": [
+    12,
+    676
+   ],
+   "notes": "Logical operators (AND, OR, NOT) allow programs to evaluate multiple conditions simultaneously, enabling complex decision-making based on combinations of true/false states. They enhance flexibility by allowing conditions like 'hour >= 9 AND hour < 17' to control program flow, which simple single-condition checks cannot achieve. These operators produce a single Boolean result from multiple operands, facilitating more nuanced branching logic in code.",
+   "next_query": null
+  }
+ ],
+ "What are the four essential front-end libraries integrated in base.html?": [
+  {
+   "query": "What are the four essential front-end libraries integrated in base.html?",
+   "shown": [
+    989,
+    988,
+    958,
+    993,
+    1015
+   ],
+   "relevant": [
+    988
+   ],
+   "notes": "The base.html template includes links to four essential front-end libraries: Bootstrap CSS, Font Awesome (awesome.min.css), jQuery, and Popper (popper.min.js). These are used to implement the responsive navigation bar and other UI components in the Todo application.",
+   "next_query": null
+  }
+ ],
+ "Determine the key differences between DRAM and SRAM": [
+  {
+   "query": "Determine the key differences between DRAM and SRAM",
+   "shown": [
+    567,
+    568,
+    565,
+    564,
+    566
+   ],
+   "relevant": [
+    567,
+    565,
+    564
+   ],
+   "notes": "SRAM is faster, smaller in size (KB to MB), and more expensive, used as cache memory inside the processor chip. DRAM is slower, larger (GB range), less expensive, and requires a refresh cycle due to capacitors losing charge over time. Both are volatile, but SRAM uses 4-6 transistors per bit while DRAM uses capacitors.",
+   "next_query": null
+  }
+ ],
+ "What values do Booleans represent?": [
+  {
+   "query": "What values do Booleans represent?",
+   "shown": [
+    4,
+    327,
+    6,
+    3,
+    5
+   ],
+   "relevant": [
+    4,
+    327,
+    6,
+    3,
+    5
+   ],
+   "notes": "Booleans represent two values: true and false. These are keywords in Python where capitalization is required. They are used to represent binary decisions or conditions in programming.",
+   "next_query": null
+  }
+ ],
+ "When an enterprise invests in technology, what difference in roles do desired expectations and metrics play in measuring possible impacts?": [
+  {
+   "query": "When an enterprise invests in technology, what difference in roles do desired expectations and metrics play in measuring possible impacts?",
+   "shown": [
+    892,
+    893,
+    898,
+    1319,
+    1116
+   ],
+   "relevant": [
+    892,
+    893
+   ],
+   "notes": "Desired expectations evaluate the project's alignment with goals like right cost, timing, and resources, while metrics measure specific outcomes such as employee satisfaction, quality of service, and investment demand. Goals focus on estimating factors like deliverables and cost of quality, whereas desired expectations assess the project's correctness and predictability of risks and benefits.",
+   "next_query": null
+  }
+ ],
+ "What function is used to create a histogram in Matplotlib?": [
+  {
+   "query": "What function is used to create a histogram in Matplotlib?",
+   "shown": [
+    315,
+    317,
+    311,
+    316,
+    314
+   ],
+   "relevant": [
+    315
+   ],
+   "notes": "The function used to create a histogram in Matplotlib is plt.hist(). It takes the data as input and can accept parameters like 'bins' and 'edgecolor' to customize the plot.",
+   "next_query": null
+  }
+ ],
+ "What is the function of F-strings in Python programming?": [
+  {
+   "query": "What is the function of F-strings in Python programming?",
+   "shown": [
+    133,
+    168,
+    326,
+    399,
+    201
+   ],
+   "relevant": [
+    399
+   ],
+   "notes": "F-strings are string literals prefixed with 'f' or 'F' that allow embedding expressions within curly braces {} for convenient string formatting. They simplify combining multiple values into a single string and support formatting numbers with leading zeros and fixed precision.",
+   "next_query": null
+  }
+ ],
+ "Impact of GDPR on solution architecture management": [
+  {
+   "query": "Impact of GDPR on solution architecture management",
+   "shown": [
+    932,
+    928,
+    907,
+    880,
+    879
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Determine the type of error raised to indicate invalid input in Python.": [
+  {
+   "query": "Determine the type of error raised to indicate invalid input in Python.",
+   "shown": [
+    283,
+    285,
+    268,
+    284,
+    24
+   ],
+   "relevant": [
+    283,
+    285,
+    284
+   ],
+   "notes": "In Python, the type of error raised to indicate invalid input (such as an invalid filename or an invalid value for a parameter) is typically a ValueError. This is demonstrated in the provided text where a Pizza class raises a ValueError for an unknown size, and a file handling example mentions raising a FileNotFoundError for an invalid filename. The text explicitly states that the raise statement is used to indicate that user input is invalid.",
+   "next_query": null
+  }
+ ],
+ "Does the binary addition rule 1 + 1 result in a carry of 1 when it produces 0?": [
+  {
+   "query": "Does the binary addition rule 1 + 1 result in a carry of 1 when it produces 0?",
+   "shown": [
+    549,
+    368,
+    675,
+    322,
+    678
+   ],
+   "relevant": [
+    549
+   ],
+   "notes": "The binary addition rule for 1 + 1 results in a sum of 0 and a carry of 1. This is explicitly shown in Table 5.2 of the provided text, which lists the inputs and outputs for binary addition operations.",
+   "next_query": null
+  }
+ ],
+ "Describe the function count(element).": [
+  {
+   "query": "Describe the function count(element).",
+   "shown": [
+    237,
+    302,
+    151,
+    338,
+    41
+   ],
+   "relevant": [
+    237
+   ],
+   "notes": "The function count(element) returns the number of times a specific element exists in a list.",
+   "next_query": null
+  }
+ ],
+ "ENIAC origination and connection to modern computers": [
+  {
+   "query": "ENIAC origination and connection to modern computers",
+   "shown": [
+    794,
+    550,
+    561,
+    627,
+    594
+   ],
+   "relevant": [
+    550,
+    561
+   ],
+   "notes": "The ENIAC, completed in 1945, was the first general-purpose computer that used vacuum tubes instead of silicon for memory. It is connected to modern computers because both are considered Turing-complete, meaning they share the same fundamental algorithmic principles and can run any algorithm, despite differences in hardware speed and scale.",
+   "next_query": "What is the definition of Turing-complete and how does it relate to the ENIAC and modern computers?"
+  },
+  {
+   "query": "What is the definition of Turing-complete and how does it relate to the ENIAC and modern computers?",
+   "shown": [
+    457,
+    468,
+    533,
+    458,
+    772
+   ],
+   "relevant": [
+    457,
+    468,
+    533,
+    458,
+    772
+   ],
+   "notes": "The ENIAC, completed in 1945, was the first general-purpose computer using vacuum tubes for memory. It connects to modern computers because both are Turing-complete, sharing fundamental algorithmic principles like memory banks, instruction tables, and program counters, despite differences in hardware speed and scale.",
+   "next_query": null
+  }
+ ],
+ "Purpose and method of application of hierarchical inheritance in subclasses of object-oriented programming design": [
+  {
+   "query": "Purpose and method of application of hierarchical inheritance in subclasses of object-oriented programming design",
+   "shown": [
+    238,
+    261,
+    262,
+    252,
+    253
+   ],
+   "relevant": [
+    261,
+    252,
+    253
+   ],
+   "notes": "Hierarchical inheritance is a pattern where multiple subclasses inherit from a single superclass, creating a tree-like structure. Its purpose is to reduce redundancy and promote modularity by allowing shared attributes and methods to be defined once in the superclass. The method of application involves defining the superclass first, then creating multiple subclasses that list the superclass in their parentheses, often using the `super()` function to call the superclass's `__init__` method and other functions.",
+   "next_query": null
+  }
+ ],
+ "Describe the functions and characteristics of a quantum computer.": [
+  {
+   "query": "Describe the functions and characteristics of a quantum computer.",
+   "shown": [
+    1207,
+    1314,
+    1208,
+    540,
+    1217
+   ],
+   "relevant": [
+    1207,
+    1208
+   ],
+   "notes": "A quantum computer performs calculations based on quantum mechanics, using qubits that can exist in superposition (both 0 and 1 simultaneously) and entanglement. Key characteristics include the ability to process multiple combinations of data at once, offering exponential speedups for specific tasks like factoring large numbers (Shor's algorithm) and simulating quantum systems. Implementations include optical photon computers, nuclear magnetic resonance (NMR), ion traps, and solid-state systems like superconducting circuits and quantum dots.",
+   "next_query": null
+  }
+ ],
+ "In Python, which style guide recommends spacing around operators?": [
+  {
+   "query": "In Python, which style guide recommends spacing around operators?",
+   "shown": [
+    20,
+    381,
+    89,
+    157,
+    383
+   ],
+   "relevant": [
+    20,
+    381,
+    383
+   ],
+   "notes": "The Python style guide that recommends spacing around operators is PEP 8. It suggests consistent spacing to avoid confusion, such as one space around assignment, comparison, and Boolean operators, while avoiding spaces inside parentheses or around the equals sign in keyword arguments.",
+   "next_query": null
+  }
+ ],
+ "Determine the differences in displaying \"Hello, World!\" in Python and Java?": [
+  {
+   "query": "Determine the differences in displaying \"Hello, World!\" in Python and Java?",
+   "shown": [
+    90,
+    321,
+    113,
+    720,
+    101
+   ],
+   "relevant": [
+    90,
+    321,
+    101
+   ],
+   "notes": "Python displays 'Hello, World!' in a single line using `print('Hello, World!')`, whereas Java requires five lines including a class definition, a main method, and `System.out.println()`. Key syntactic differences include Python's lack of need for semicolons, braces, or explicit class/method declarations for this task, while Java requires them. Python is noted for being more concise and straightforward compared to Java.",
+   "next_query": null
+  }
+ ],
+ "Key Exchange vs Key Derivation of cryptographic systems": [
+  {
+   "query": "Key Exchange vs Key Derivation of cryptographic systems",
+   "shown": [
+    1259,
+    1302,
+    1268,
+    1265,
+    1261
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "How does short-circuit evaluation improve efficiency in conditional statements?": [
+  {
+   "query": "How does short-circuit evaluation improve efficiency in conditional statements?",
+   "shown": [
+    678,
+    328,
+    33,
+    32,
+    679
+   ],
+   "relevant": [
+    678
+   ],
+   "notes": "Short-circuit evaluation improves efficiency by avoiding the evaluation of the second operand in a logical expression if the result of the first operand already determines the final outcome. For example, in an 'AND' operation, if the first operand is false, the entire expression is false, so the second operand is skipped. Similarly, in an 'OR' operation, if the first operand is true, the second operand is not evaluated because the result is already known to be true.",
+   "next_query": null
+  }
+ ],
+ "What are some secure coding practices mentioned for preventing buffer overflows?": [
+  {
+   "query": "What are some secure coding practices mentioned for preventing buffer overflows?",
+   "shown": [
+    1284,
+    1278,
+    1275,
+    1272,
+    1274
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "What key method was used to achieve concurrency in the OS in the late 70s?": [
+  {
+   "query": "What key method was used to achieve concurrency in the OS in the late 70s?",
+   "shown": [
+    611,
+    641,
+    644,
+    642,
+    612
+   ],
+   "relevant": [
+    611
+   ],
+   "notes": "In the late 1970s, the key method used to achieve concurrency in operating systems was multitasking, which allowed the OS to run multiple processes simultaneously using time slicing. This approach replaced earlier time-sharing methods that handled single tasks sequentially.",
+   "next_query": null
+  }
+ ],
+ "Symbol, examples, output of left vs. right vs. centered string alignment.": [
+  {
+   "query": "Symbol, examples, output of left vs. right vs. centered string alignment.",
+   "shown": [
+    139,
+    138,
+    337,
+    123,
+    121
+   ],
+   "relevant": [
+    139
+   ],
+   "notes": "String alignment is controlled by symbols placed after the field width in a format specification: '<' for left-alignment, '>' for right-alignment, and '^' for center-alignment. If no alignment symbol is provided, the default is left-alignment. The field width specifies the minimum length, padding the string with spaces if it is shorter.",
+   "next_query": null
+  }
+ ],
+ "Unstructured programming language": [
+  {
+   "query": "Unstructured programming language",
+   "shown": [
+    487,
+    531,
+    491,
+    486,
+    690
+   ],
+   "relevant": [
+    487,
+    486
+   ],
+   "notes": "Unstructured programming relies on GOTO statements to control flow, leading to complex and difficult-to-read 'spaghetti code'. In contrast, structured programming avoids GOTOs by using conditionals and iteration statements to manage control flow logically. Low-level languages like assembly can be written in an unstructured manner, while modern high-level languages generally enforce structured paradigms.",
+   "next_query": "What are the specific disadvantages of unstructured programming compared to structured programming?"
+  },
+  {
+   "query": "What are the specific disadvantages of unstructured programming compared to structured programming?",
+   "shown": [
+    526,
+    717,
+    522,
+    602,
+    489
+   ],
+   "relevant": [
+    522,
+    489
+   ],
+   "notes": "Unstructured programming relies on GOTO statements for control flow, often resulting in 'spaghetti code'. In contrast, structured programming avoids GOTOs by using conditionals and loops. Modern middle-level and high-level languages are generally structured, while low-level languages like assembly can be unstructured.",
+   "next_query": null
+  }
+ ],
+ "How does software engineering differ from theoretical computer science?": [
+  {
+   "query": "How does software engineering differ from theoretical computer science?",
+   "shown": [
+    803,
+    870,
+    794,
+    505,
+    801
+   ],
+   "relevant": [
+    803,
+    870,
+    801
+   ],
+   "notes": "Software engineering differs from theoretical computer science by focusing on the practical application of engineering principles to design, construct, and deploy production software solutions, emphasizing systematic, disciplined, and quantifiable approaches to manage time, cost, and resources. In contrast, computer science focuses heavily on theoretical and mathematical principles, such as algorithms, data structures, and computational processes, often requiring a deeper level of theoretical knowledge like establishing asymptotic time complexity. While software engineering is a subarea of computer science, it prioritizes solving practical issues in team-based development and delivering functional software that meets specific requirements.",
+   "next_query": null
+  }
+ ],
+ "API Google uses for customizing map content display on webpages.": [
+  {
+   "query": "API Google uses for customizing map content display on webpages.",
+   "shown": [
+    659,
+    1183,
+    1018,
+    658,
+    976
+   ],
+   "relevant": [
+    659,
+    658
+   ],
+   "notes": "Google provides a JavaScript Maps API specifically for customizing map content to display on web pages. This API allows users to create custom maps with routes, stops, and estimated travel times, or display business locations and operating hours.",
+   "next_query": null
+  }
+ ],
+ "Did computational models play a role in accelerating vaccine development during the COVID-19 pandemic?": [
+  {
+   "query": "Did computational models play a role in accelerating vaccine development during the COVID-19 pandemic?",
+   "shown": [
+    738,
+    511,
+    816,
+    627,
+    650
+   ],
+   "relevant": [
+    738
+   ],
+   "notes": "Computational models and computer science played a significant role in accelerating vaccine development during the COVID-19 pandemic. Specifically, the rapid sharing of the SARS-CoV-2 genetic sequence allowed pharmaceutical companies to begin developing vaccines much faster than in the past. Additionally, algorithms and specialized sensors were used to manage the complex logistics of producing, packaging, and distributing the vaccines globally while maintaining necessary temperature controls.",
+   "next_query": null
+  }
+ ],
+ "Which menu in the NetBeans IDE contains the option to rename a method?": [
+  {
+   "query": "Which menu in the NetBeans IDE contains the option to rename a method?",
+   "shown": [
+    859,
+    858,
+    852,
+    851,
+    215
+   ],
+   "relevant": [
+    859,
+    858
+   ],
+   "notes": "In the NetBeans IDE, the option to rename a method is found under the 'Refactor' menu. This action is specifically listed as 'Rename...' with the keyboard shortcut Ctrl+R.",
+   "next_query": null
+  }
+ ],
+ "What type of software development is React Native used for?": [
+  {
+   "query": "What type of software development is React Native used for?",
+   "shown": [
+    1015,
+    1260,
+    1017,
+    1019,
+    1021
+   ],
+   "relevant": [
+    1015,
+    1260,
+    1017
+   ],
+   "notes": "React Native is an open-source JavaScript framework used to build native applications for mobile devices (iOS and Android). It allows developers to create cross-platform mobile apps using a unified approach, leveraging React for the user interface while connecting to back-end services like Node or Django via HTTP requests.",
+   "next_query": null
+  }
+ ],
+ "How does the use of tools like GitHub support iterative workflows in software development?": [
+  {
+   "query": "How does the use of tools like GitHub support iterative workflows in software development?",
+   "shown": [
+    853,
+    852,
+    854,
+    532,
+    828
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "What are the benefits of using a line plot in data visualization for data science?": [
+  {
+   "query": "What are the benefits of using a line plot in data visualization for data science?",
+   "shown": [
+    317,
+    309,
+    310,
+    313,
+    348
+   ],
+   "relevant": [
+    309,
+    310,
+    348
+   ],
+   "notes": "A line plot is used to visualize trends and changes over time by connecting data points with line segments. It is particularly effective for displaying how variables change across a continuous range, such as time periods. Common visualization types like bar plots, histograms, and box plots serve different purposes, such as comparing categories or summarizing distributions, but line plots are specifically highlighted for trend analysis.",
+   "next_query": null
+  }
+ ],
+ "Identify the mistake YouTube made in their C integer type and the effects of this mistake.": [
+  {
+   "query": "Identify the mistake YouTube made in their C integer type and the effects of this mistake.",
+   "shown": [
+    495,
+    362,
+    365,
+    322,
+    279
+   ],
+   "relevant": [
+    495
+   ],
+   "notes": "YouTube made a mistake by using the 'int' data type for their video view counter, assuming it could hold up to 2 billion views. This was insufficient because the 'int' type on their system overflowed when the 'Gangnam Style' video surpassed 2 billion views, causing the counter to wrap around to a negative number. The fix involved changing the data type to 'long'.",
+   "next_query": null
+  }
+ ],
+ "Does Linux use backslashes for file path syntax in Python?": [
+  {
+   "query": "Does Linux use backslashes for file path syntax in Python?",
+   "shown": [
+    274,
+    345,
+    273,
+    257,
+    90
+   ],
+   "relevant": [
+    274
+   ],
+   "notes": "Linux uses forward slashes (/) for file paths, not backslashes. While Windows uses backslashes, Python allows forward slashes on Windows as well, but the specific syntax for Linux paths requires forward slashes.",
+   "next_query": null
+  }
+ ],
+ "What function does Python use to open a file?": [
+  {
+   "query": "What function does Python use to open a file?",
+   "shown": [
+    265,
+    264,
+    345,
+    269,
+    286
+   ],
+   "relevant": [
+    264,
+    286
+   ],
+   "notes": "Python uses the built-in open() function to open a file. The function requires the filename as an argument and optionally a mode parameter (defaulting to 'r' for reading). Common modes include 'r' (read), 'w' (write), and 'a' (append).",
+   "next_query": null
+  }
+ ],
+ "How do the principles of string immutability and the use of string methods like find() and count() contribute to writing safe and efficient code?": [
+  {
+   "query": "How do the principles of string immutability and the use of string methods like find() and count() contribute to writing safe and efficient code?",
+   "shown": [
+    145,
+    128,
+    131,
+    127,
+    130
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "What are the functions used in the SQL statement to select a particular name?": [
+  {
+   "query": "What are the functions used in the SQL statement to select a particular name?",
+   "shown": [
+    737,
+    748,
+    1109,
+    741,
+    98
+   ],
+   "relevant": [
+    748
+   ],
+   "notes": "The SQL function used to select a particular name is the WHERE clause, which filters rows based on a condition (e.g., WHERE Fname = 'Andy'). The SELECT statement retrieves columns, and FROM specifies the table, but the selection logic relies on the WHERE condition.",
+   "next_query": "What are the specific SQL functions or clauses used to filter rows by a specific value in a column?"
+  },
+  {
+   "query": "What are the specific SQL functions or clauses used to filter rows by a specific value in a column?",
+   "shown": [
+    305,
+    319,
+    306,
+    303,
+    740
+   ],
+   "relevant": [
+    740
+   ],
+   "notes": "The provided text discusses SQL operators like Select, Project, and various join types, but it does not explicitly list the specific functions (like UPPER, LOWER, or CONCAT) used to manipulate or select a 'particular name' within a SQL statement. The text focuses more on relational algebra concepts and join operations rather than specific string manipulation functions in SQL.",
+   "next_query": "What are the SQL string functions used to select or manipulate a specific name in a query?"
+  },
+  {
+   "query": "What are the SQL string functions used to select or manipulate a specific name in a query?",
+   "shown": [
+    337,
+    399,
+    139,
+    64,
+    795
+   ],
+   "relevant": [],
+   "notes": "The provided search results discuss Python string manipulation functions (like index, find, split, join, format) and general SQL concepts (normal forms, DBMS architecture), but none of the pages explicitly list the specific SQL functions (such as UPPER, LOWER, SUBSTRING, or LIKE) used to select or manipulate a particular name within an SQL statement.",
+   "next_query": "What are the specific SQL functions used to select or manipulate a name in a SQL query?"
+  }
+ ],
+ "Explain the role and process of parentheses in managing the Boolean conditions.": [
+  {
+   "query": "Explain the role and process of parentheses in managing the Boolean conditions.",
+   "shown": [
+    3,
+    20,
+    33,
+    679,
+    678
+   ],
+   "relevant": [
+    678
+   ],
+   "notes": "Parentheses are used to override the default operator precedence in Boolean and arithmetic expressions, ensuring specific operations are evaluated first. For example, (5 + 2) * 4 evaluates to 28, whereas 5 + 2 * 4 evaluates to 13 due to standard precedence rules. This allows programmers to control the order of evaluation in complex conditions.",
+   "next_query": "How do parentheses affect short-circuit evaluation in Boolean expressions?"
+  },
+  {
+   "query": "How do parentheses affect short-circuit evaluation in Boolean expressions?",
+   "shown": [
+    19,
+    17,
+    32,
+    328,
+    676
+   ],
+   "relevant": [
+    19,
+    17,
+    328
+   ],
+   "notes": "Parentheses override default operator precedence to control the evaluation order of Boolean conditions, ensuring specific comparisons or logical operations are performed before others. They also enhance code clarity by grouping related conditions, such as separating multiple comparisons connected by 'and' or 'or'. For example, (A and B) or C ensures the 'and' operation happens before the 'or' operation, regardless of standard precedence rules.",
+   "next_query": null
+  }
+ ],
+ "How do heuristics differ from process patterns?": [
+  {
+   "query": "How do heuristics differ from process patterns?",
+   "shown": [
+    1005,
+    1355,
+    881,
+    994,
+    1358
+   ],
+   "relevant": [
+    1005,
+    1355
+   ],
+   "notes": "Heuristics are rules of thumb that emerge when process patterns become inherent parts of the creation process, serving as general guidelines for quick problem-solving when exact solutions aren't possible. In contrast, process patterns are repeatable, adaptable methods or high-level techniques used to create or reuse components in business solution architectures.",
+   "next_query": null
+  }
+ ],
+ "What is a specific Java function signature used to pay an employee, and what are the impacts of using two mixed loops in a program?": [
+  {
+   "query": "What is a specific Java function signature used to pay an employee, and what are the impacts of using two mixed loops in a program?",
+   "shown": [
+    685,
+    686,
+    48,
+    718,
+    717
+   ],
+   "relevant": [
+    686,
+    48
+   ],
+   "notes": "The specific Java function signature used to pay an employee is `double payEmp(String name, double payRate, double hours)`, which returns the calculated salary. Using two mixed loops (e.g., a `for` loop and a `while` loop) in a nested structure allows for flexible iteration, such as processing a list of numbers while simultaneously filtering or counting specific conditions like even numbers within that list.",
+   "next_query": null
+  }
+ ],
+ "What is a logical OR operator, and what is its precedence compared to other logical operators?": [
+  {
+   "query": "What is a logical OR operator, and what is its precedence compared to other logical operators?",
+   "shown": [
+    18,
+    32,
+    676,
+    675,
+    328
+   ],
+   "relevant": [
+    18,
+    676
+   ],
+   "notes": "The logical OR operator (represented as 'or' in Python or '||'/'|' in other languages) connects two or more expressions and evaluates to True if at least one operand is True. According to the operator precedence table in P1, the logical OR operator has lower precedence than the logical AND operator and the NOT operator.",
+   "next_query": "What is the specific precedence order of NOT, AND, and OR operators relative to each other?"
+  },
+  {
+   "query": "What is the specific precedence order of NOT, AND, and OR operators relative to each other?",
+   "shown": [
+    19,
+    235,
+    17,
+    677,
+    678
+   ],
+   "relevant": [
+    17
+   ],
+   "notes": "The logical OR operator (||) evaluates to True if at least one operand is True. According to the operator precedence table in P3, logical OR has lower precedence than logical AND and the NOT operator.",
+   "next_query": null
+  }
+ ],
+ "What is a while loop, and how is it used to create a nested loop?": [
+  {
+   "query": "What is a while loop, and how is it used to create a nested loop?",
+   "shown": [
+    45,
+    44,
+    47,
+    58,
+    36
+   ],
+   "relevant": [
+    36,
+    44,
+    47
+   ],
+   "notes": "A while loop is a code construct that repeatedly executes a set of statements (the loop body) as long as a given condition (loop expression) remains true. A nested loop is formed by placing one loop inside the body of another, where the outer loop controls the number of times the inner loop fully executes. Both while and for loops can be nested, with the inner loop's execution count determined by the outer loop's iterations.",
+   "next_query": null
+  }
+ ],
+ "Which built-in Python function facilitates the implementation of a magic method to attain polymorphic behavior by verifying an object's type?\n": [
+  {
+   "query": "Which built-in Python function facilitates the implementation of a magic method to attain polymorphic behavior by verifying an object's type?\n",
+   "shown": [
+    250,
+    207,
+    215,
+    248,
+    208
+   ],
+   "relevant": [
+    207,
+    248,
+    208
+   ],
+   "notes": "Magic methods (dunder methods) are special methods in Python that start and end with double underscores, used to customize behavior like operator overloading. Polymorphism is achieved when a single function name (like `len()`) or operator works with different object types by calling the appropriate magic method defined in each class. The built-in function `type()` is used to verify an object's type, which is essential for implementing polymorphic behavior where the correct magic method is selected based on the object's class.",
+   "next_query": "Which built-in Python function is used to check an object's type for polymorphic behavior?"
+  },
+  {
+   "query": "Which built-in Python function is used to check an object's type for polymorphic behavior?",
+   "shown": [
+    405,
+    695,
+    714,
+    406,
+    245
+   ],
+   "relevant": [
+    405,
+    406
+   ],
+   "notes": "The built-in Python function `type()` is used to verify an object's type, which is essential for implementing polymorphic behavior where the correct magic method is selected based on the object's class. The function `id()` returns an object's unique identity, while `type()` returns its class information (e.g., `<class 'int'>`).",
+   "next_query": null
+  }
+ ],
+ "What is the brief description of cognitive computing, and how is it correlated with Neuromorphic computing and Quantum Computing?": [
+  {
+   "query": "What is the brief description of cognitive computing, and how is it correlated with Neuromorphic computing and Quantum Computing?",
+   "shown": [
+    1204,
+    1206,
+    1207,
+    1217,
+    1203
+   ],
+   "relevant": [
+    1204,
+    1206,
+    1207
+   ],
+   "notes": "Cognitive computing is defined as a computing approach combining AI and cognitive science to mimic basic human brain functions, enabling robots to handle ambiguity, learn, reason, and show emotions. Neuromorphic computing is a hardware architecture modeled after the human brain's neurons and synapses, introduced by Carver Mead in 1990, designed to provide faster, more complex, and power-efficient computations for machine learning. Quantum computing is a machine that performs calculations based on quantum mechanics principles, using qubits that can exist in superposition (both 0 and 1 simultaneously) to process information more efficiently than classical computers.",
+   "next_query": null
+  }
+ ],
+ "What properties are shown in computational integrity proofs, and which pillar is responsible for physical resources such as hardware and software?": [
+  {
+   "query": "What properties are shown in computational integrity proofs, and which pillar is responsible for physical resources such as hardware and software?",
+   "shown": [
+    1329,
+    1265,
+    1323,
+    1317,
+    1318
+   ],
+   "relevant": [
+    1265,
+    1317
+   ],
+   "notes": "Computational integrity proofs exhibit the properties of completeness, soundness, succinctness, and zero-knowledge. The pillar of responsible computing responsible for physical resources such as hardware and software is 'responsible infrastructure'.",
+   "next_query": null
+  }
+ ],
+ "Explain the primary benefit of a breadth-first search over a depth-first search, and analyze the worst-case runtime bound for comparison sorting algorithms.": [
+  {
+   "query": "Explain the primary benefit of a breadth-first search over a depth-first search, and analyze the worst-case runtime bound for comparison sorting algorithms.",
+   "shown": [
+    454,
+    452,
+    470,
+    449,
+    453
+   ],
+   "relevant": [
+    454,
+    452
+   ],
+   "notes": "The primary benefit of breadth-first search (BFS) over depth-first search (DFS) is that BFS explores vertices level-by-level, ensuring it finds the shortest path in unweighted graphs. Regarding sorting, comparison-based algorithms have a proven worst-case lower bound of O(N log N), making it impossible to achieve O(N) runtime for such algorithms.",
+   "next_query": null
+  }
+ ],
+ "What is the name of the platform OpenStax uses for Community Hubs, and what two types of questions does the Test Bank include beyond multiple-choice and true/false? ": [
+  {
+   "query": "What is the name of the platform OpenStax uses for Community Hubs, and what two types of questions does the Test Bank include beyond multiple-choice and true/false? ",
+   "shown": [
+    472,
+    483,
+    57,
+    796,
+    1357
+   ],
+   "relevant": [
+    472,
+    483
+   ],
+   "notes": "OpenStax uses OER Commons as the platform for its Community Hubs. The Test Bank includes short answer questions and long answer questions in addition to multiple-choice and true/false questions.",
+   "next_query": null
+  }
+ ],
+ "How is the ternary operator in Python evaluated, and how do you evaluate conditions and execute code statements?": [
+  {
+   "query": "How is the ternary operator in Python evaluated, and how do you evaluate conditions and execute code statements?",
+   "shown": [
+    30,
+    32,
+    9,
+    328,
+    33
+   ],
+   "relevant": [
+    30,
+    32,
+    9,
+    328,
+    33
+   ],
+   "notes": "The ternary operator (conditional expression) in Python is evaluated by first checking the condition; if true, the 'if' expression is evaluated, otherwise the 'else' expression is evaluated. Conditions are expressions that evaluate to True or False using comparison, logical, and boolean operators, which are executed in blocks defined by if, elif, and else statements based on precedence rules.",
+   "next_query": null
+  }
+ ],
+ "What would be the specific code for a desired output of \"Today? is? Monday!!I like string beans,\" and what Python writing variable is known as all lowercase with underscores?": [
+  {
+   "query": "What would be the specific code for a desired output of \"Today? is? Monday!!I like string beans,\" and what Python writing variable is known as all lowercase with underscores?",
+   "shown": [
+    321,
+    168,
+    157,
+    201,
+    113
+   ],
+   "relevant": [
+    113
+   ],
+   "notes": "The specific code to produce the output 'Today? is? Monday!!I like string beans,' is: print('Today', 'is', 'Monday', sep='?', end='!!'); print('I like string beans.') The Python writing variable style known as all lowercase with underscores is called 'snake case'.",
+   "next_query": null
+  }
+ ],
+ "What are the specific ranges of mechanisms in IPC that enable processes to have communication with each other, and what is the importance of time slice in CPU performance?": [
+  {
+   "query": "What are the specific ranges of mechanisms in IPC that enable processes to have communication with each other, and what is the importance of time slice in CPU performance?",
+   "shown": [
+    610,
+    619,
+    608,
+    641,
+    611
+   ],
+   "relevant": [],
+   "notes": "",
+   "next_query": null
+  }
+ ],
+ "Explain the main focuses of the first and fourth pillars of responsible computing, and how they support them.": [
+  {
+   "query": "Explain the main focuses of the first and fourth pillars of responsible computing, and how they support them.",
+   "shown": [
+    1318,
+    1317,
+    1332,
+    1329,
+    1320
+   ],
+   "relevant": [
+    1317,
+    1318
+   ],
+   "notes": "The first pillar of responsible computing is 'Responsible Data Centers,' which focuses on sustainability, green energy, and minimizing carbon and water footprints. The fourth pillar is 'Responsible Data Usage,' which emphasizes using data securely to ensure transparency, fairness, and respect for users while preventing discrimination and harm.",
+   "next_query": null
+  }
+ ],
+ "What potential issue arises if a recursive algorithm does not include a base case, and how does the factorial function avoid this problem?": [
+  {
+   "query": "What potential issue arises if a recursive algorithm does not include a base case, and how does the factorial function avoid this problem?",
+   "shown": [
+    221,
+    222,
+    949,
+    236,
+    232
+   ],
+   "relevant": [
+    222
+   ],
+   "notes": "If a recursive algorithm lacks a base case, it results in an infinite computation (infinite loop) due to excessive process calls. The factorial function avoids this by including base cases: when n is 1 (or 0), the recursion stops because the value is known (1! = 1 or 0! = 1).",
+   "next_query": null
+  }
+ ],
+ "Determine three characteristics of dictionary in Python and explain how the use of classes in object-oriented programming promotes code reusability.": [
+  {
+   "query": "Determine three characteristics of dictionary in Python and explain how the use of classes in object-oriented programming promotes code reusability.",
+   "shown": [
+    195,
+    393,
+    340,
+    169,
+    173
+   ],
+   "relevant": [
+    169,
+    173,
+    340
+   ],
+   "notes": "Python dictionaries are mutable, unordered collections of key-value pairs where keys must be unique and immutable. They support efficient lookups and allow for nested structures. Classes in OOP promote code reusability by encapsulating data and methods into reusable templates, enabling inheritance and abstraction.",
+   "next_query": "How do classes in Python promote code reusability through inheritance and encapsulation?"
+  },
+  {
+   "query": "How do classes in Python promote code reusability through inheritance and encapsulation?",
+   "shown": [
+    238,
+    215,
+    240,
+    239,
+    692
+   ],
+   "relevant": [
+    238,
+    239
+   ],
+   "notes": "Python dictionaries are mutable, unordered collections of key-value pairs with unique, immutable keys that support efficient lookups and nested structures. In OOP, classes promote code reusability primarily through inheritance, where subclasses inherit attributes and methods from superclasses, reducing redundancy and enabling code extension.",
+   "next_query": null
+  }
+ ],
+ "What command installs the package needed to parse JSON requests, and which specific middleware configuration in server.js makes this parsed data available to the controller?": [
+  {
+   "query": "What command installs the package needed to parse JSON requests, and which specific middleware configuration in server.js makes this parsed data available to the controller?",
+   "shown": [
+    997,
+    996,
+    1110,
+    1048,
+    1112
+   ],
+   "relevant": [
+    996
+   ],
+   "notes": "The command to install the package needed to parse JSON requests is 'npm install express mongoose body-parser cors -save', specifically installing 'body-parser'. In server.js, the middleware configuration 'app.use(bodyParser.json())' makes the parsed data available to the controller.",
+   "next_query": null
+  }
+ ],
+ "List all the required prerequisite versions of technologies and tools used to build a Todo application and define the impacts of React Native usage. ": [
+  {
+   "query": "List all the required prerequisite versions of technologies and tools used to build a Todo application and define the impacts of React Native usage. ",
+   "shown": [
+    1017,
+    1015,
+    1046,
+    995,
+    1023
+   ],
+   "relevant": [
+    1017,
+    1015,
+    1046,
+    995,
+    1023
+   ],
+   "notes": "To build the Todo mobile application using React Native and Node, the required prerequisite versions are: React Native v0.67, Node v14.17.5, ExpressJS v4.17.2, MongooseJS v6.1.9, and Axios v0.21.0. The development environment requires Android Studio v2021.1.1 for Android or Xcode for iOS. React Native serves as the front-end framework for building native mobile user interfaces, while Node acts as the back-end server utilizing a REST API.",
+   "next_query": null
+  }
+ ],
+ "Explain how authentication, authorization, and access enforcement work together to secure an operating system.": [
+  {
+   "query": "Explain how authentication, authorization, and access enforcement work together to secure an operating system.",
+   "shown": [
+    632,
+    648,
+    637,
+    645,
+    586
+   ],
+   "relevant": [
+    632,
+    637,
+    645
+   ],
+   "notes": "Authentication verifies user identity by checking credentials like passwords or two-factor methods. Authorization determines which principals can perform specific operations on objects based on defined privileges. Access enforcement is the OS component that actively controls access using the information from authentication and authorization, often implemented via mechanisms like Access Control Lists (ACLs) or capability lists.",
+   "next_query": null
+  }
+ ],
+ "Provide the steps for setting up the Android emulator and enumerate the commands needed to install the packages required for the reactnativefrontend directory.": [
+  {
+   "query": "Provide the steps for setting up the Android emulator and enumerate the commands needed to install the packages required for the reactnativefrontend directory.",
+   "shown": [
+    1023,
+    1021,
+    1019,
+    1020,
+    1017
+   ],
+   "relevant": [
+    1017,
+    1019,
+    1020,
+    1021,
+    1023
+   ],
+   "notes": "To set up the Android emulator, download and install Android Studio, then use the Device Manager to create a virtual device (e.g., Pixel 5 API 28). To install required packages in the reactnativefrontend directory, run the following commands: npm install react-native-screens, npm install react-native-safe-area-context, npm install react-native-screens, npm install react-native-gesture-handler, npm install react-native-reanimated, npm install react-native-modal, npm install moment@2.29.1, npm install axios@0.21.0, and npm install react-navigation-stack.",
+   "next_query": null
+  }
+ ]
+}

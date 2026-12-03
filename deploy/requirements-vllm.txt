@@ -1,0 +1,4 @@
+# Separate venv for the vLLM model servers (Python 3.12). torch 2.14 comes with vLLM.
+#   uv venv ~/.venv-vllm --python 3.12 && VIRTUAL_ENV=~/.venv-vllm uv pip install -r requirements-vllm.txt
+# Set VLLM_VENV if the venv is somewhere else.
+vllm==0.34.0

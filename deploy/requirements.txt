@@ -1,0 +1,21 @@
+# Main venv for the deploy scripts (Python 3.10; versions used for the runs in findings.md).
+#   pip install -r requirements.txt
+# vLLM runs in its own venv, because it pins its own torch: see requirements-vllm.txt.
+# Also needs tmux on the PATH (rag_system.py starts each vLLM server in a tmux session).
+
+# rag_system.py: the document store
+chromadb==1.5.9
+httpx==0.28.1
+huggingface_hub==1.33.0
+numpy==2.2.6
+pymupdf==1.28.2
+tokenizers==0.23.3
+
+# rag_server.py: the MCP search server (notebook 12)
+bm25s==0.3.15
+PyStemmer==3.1.0
+mcp==2.3.0
+
+# rag_server.py and test_rag_system_vidore.py: loading ViDoRe V3
+datasets==5.1.0
+pandas==2.3.3
